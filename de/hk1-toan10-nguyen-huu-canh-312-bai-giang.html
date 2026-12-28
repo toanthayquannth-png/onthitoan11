@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HK1 TOÁN 10 — THPT NGUYỄN HỮU CẢNH (TP.HCM) 2026-2027 — MÃ ĐỀ 312 - Bài giảng</title>
+<style>:root{--m:#1F6F5B}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{--n:#1C7378;margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:#1E1A1B;font:17px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+body.luyen-tap{--n:#2C5D96}body.lam-bai{--n:#BA3A2C}body.trinh-chieu{--n:#8D3567}
+.khung{max-width:900px;margin:0 auto;padding:0 14px}
+.dau{position:sticky;top:0;z-index:20;background:var(--n);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.dau .khung{display:flex;align-items:center;gap:10px;min-height:54px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.dau h1{font-size:1.02rem;margin:0;flex:1 1 12em;line-height:1.3}
+.ve{color:#fff;text-decoration:none;font-size:1.4rem;padding:2px 8px}
+#cong-cu{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #E0A100;outline-offset:1px}
+#cong-cu button{background:rgba(255,255,255,.17);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:4px 11px;font-size:.88rem;min-height:34px}
+#cong-cu button[aria-pressed=true]{background:#fff;color:var(--n)}
+.dongho{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem}
+.phan{font-size:1.05rem;margin:26px 0 8px;color:var(--n)}
+.cau{background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);border-radius:14px;padding:12px 16px 14px;margin:12px 0;scroll-margin-top:80px}
+.cau header{display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.so{font-weight:700;color:var(--n)}
+.muc{font-size:.76rem;border-radius:20px;padding:1px 10px;background:#eef;color:#334}
+.mN{background:#E3F4E6;color:#1D5A2A}.mH{background:#E3EEFB;color:#1E4B7E}.mV{background:#FDF0D8;color:#7A4B00}.mC{background:#FBE3E0;color:#8E261B}
+.hinh{display:block;text-align:center;margin:10px 0;overflow-x:auto}
+.hinh svg,.hinh img{max-width:100%;height:auto;display:inline-block;vertical-align:middle}
+.p .hinh{margin:0}
+.kem{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.kem>div:last-child{max-width:min(360px,44vw)}
+.giua{text-align:center}.cuon{display:block;overflow-x:auto;margin:10px 0}
+.bang{border-collapse:collapse;margin:0 auto}.bang td{border:1px solid #9aa;padding:4px 10px;text-align:center}
+.rieng{list-style:none}
+.pa{display:grid;gap:8px;margin-top:10px}.cot4{grid-template-columns:repeat(4,1fr)}.cot2{grid-template-columns:1fr 1fr}
+.p{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;color:inherit;border:1.5px solid #c9d3d6;border-radius:10px;padding:8px 12px;min-height:46px;min-width:0}
+.p>span{min-width:0;overflow-x:auto;overflow-y:hidden;flex:1}
+.p>b{flex:none;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#eef2f3;font-size:.88rem}
+.p.chon,.nut2 .chon{border-color:var(--n);background:color-mix(in srgb,var(--n) 12%,#fff)}.p.chon>b{background:var(--n);color:#fff}
+.dung{border-color:#217A3A!important;background:#E4F5E8!important;color:#124a22!important}.sai{border-color:#B3261E!important;background:#FBE5E3!important;color:#7c1711!important}
+.y{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #e3e8ea;padding:8px 0}.y>span:first-child{min-width:0;overflow-x:auto;overflow-y:hidden}
+.nut2{display:flex;gap:6px;flex:none}.nut2 button{border:1.5px solid #c9d3d6;background:#fff;color:inherit;border-radius:8px;min-width:58px;min-height:40px}
+.ngan{margin-top:10px}.ngan input{width:9em;font-size:1.1rem;padding:6px 10px;border:1.5px solid #9fb0b4;border-radius:8px;text-align:center}
+.tl{width:100%;margin-top:10px;border:1.5px solid #9fb0b4;border-radius:8px;padding:8px}
+.cc{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.cc button,.nutto{border:1.5px solid var(--n);color:var(--n);background:#fff;border-radius:8px;padding:5px 13px;font-size:.92rem;min-height:38px}
+.cc .kt,.nutto{background:var(--n);color:#fff}
+.bao{margin:8px 0 0;font-weight:600}.bao:empty{display:none}
+.lg{margin-top:10px;padding:10px 14px;border-radius:10px;background:#F6F8F2;border:1px solid #d9e0cc;overflow-x:auto}
+.loi-hinh{color:#B3261E}
+mjx-container[display=true]{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.bangso{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.bangso button{min-width:40px;height:38px;border-radius:8px;border:1.5px solid #c9d3d6;background:#fff;color:inherit}.bangso .day{background:color-mix(in srgb,var(--n) 18%,#fff);border-color:var(--n)}.bangso .nay{outline:3px solid var(--n);outline-offset:1px}
+.bangso i{font-style:normal;align-self:center;font-weight:700;color:var(--n);margin:0 2px 0 6px}
+.dieu{display:flex;justify-content:space-between;gap:10px;margin:14px 0}
+.the{background:#fff;border-radius:14px;padding:18px;margin:18px 0;border:1px solid #d5dfe1}.the h2{margin-top:0}.the label{display:block;margin:10px 0;font-weight:600}.the input{display:block;width:100%;padding:9px 12px;border:1.5px solid #9fb0b4;border-radius:8px;font-weight:400;margin-top:4px}
+.diem{font-size:2rem;font-weight:800;color:var(--n);margin:.2em 0}
+footer{text-align:center;color:#566;font-size:.9rem;padding:20px 14px 34px}
+/* trình chiếu */
+body.trinh-chieu{--co:1.5;overflow:hidden;background:#fff}
+.trinh-chieu footer,.trinh-chieu .phan{display:none}
+.trinh-chieu #than{max-width:none;padding:0 3vw;height:calc(100dvh - 60px);overflow:auto;position:relative}
+.trinh-chieu .dau .khung{max-width:none}
+.trinh-chieu .cau{display:none;border:0;border-radius:0;font-size:calc(17px*var(--co));padding:12px 0 70px;max-width:1500px;margin:0 auto}
+.trinh-chieu .cau.nay{display:block}
+.trinh-chieu .cc button,.trinh-chieu .muc{font-size:1rem}
+.trinh-chieu .cc{position:relative;z-index:6}
+.trinh-chieu .p>b{width:1.7em;height:1.7em}
+#ve{position:absolute;left:0;top:0;z-index:5;pointer-events:none;touch-action:none}#ve.bat{pointer-events:auto;cursor:crosshair}
+@media(max-width:640px){body{font-size:16px}.cot4{grid-template-columns:1fr 1fr}.cot2{grid-template-columns:1fr}.kem{grid-template-columns:1fr}.kem>div:last-child{max-width:100%}.y{flex-wrap:wrap}.cau{padding:10px 12px}.trinh-chieu .cau{font-size:calc(12.5px*var(--co))}}
+@media print{.dau,.cc,footer,.bangso,.dieu{display:none}.cau{break-inside:avoid;border:0}}
+</style>
+<script>
+window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],
+macros:{heva:['\\left\\{\\begin{aligned}#1\\end{aligned}\\right.',1],hoac:['\\left[\\begin{aligned}#1\\end{aligned}\\right.',1],vv:['\\overrightarrow{#1}',1],vec:['\\overrightarrow{#1}',1],wideparen:['\\overset{\\frown}{#1}',1],parallelogram:'\\unicode{x25B1}'}},
+chtml:{mtextInheritFont:true},options:{ignoreHtmlClass:'khong-toan',enableMenu:true}};
+</script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
+</head>
+<body class="bai-giang">
+<header class="dau"><div class="khung"><a class="ve" href="../index.html" aria-label="Về danh sách đề">←</a><h1>HK1 TOÁN 10 — THPT NGUYỄN HỮU CẢNH (TP.HCM) 2026-2027 — MÃ ĐỀ 312</h1><div id="cong-cu"></div></div></header>
+<main class="khung" id="than">
+<h2 class="phan">PHẦN I. Trắc nghiệm nhiều lựa chọn</h2>
+<section class="cau" id="c1" data-n="1" data-loai="mc" data-da="C"><header><span class="so">Câu 1</span></header><div class="de">Cho hình bình hành $ABCD$. Mệnh đề nào sau đây đúng?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{BD}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{DB}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\overrightarrow{BA}+\overrightarrow{BC}=\overrightarrow{BD}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\overrightarrow{BA}+\overrightarrow{BC}=\overrightarrow{DB}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hình bình hành $ABCD$. Mệnh đề nào sau đây đúng?
+\choice{$\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{BD}$}{$\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{DB}$}{\True $\overrightarrow{BA}+\overrightarrow{BC}=\overrightarrow{BD}$}{$\overrightarrow{BA}+\overrightarrow{BC}=\overrightarrow{DB}$}
+\loigiai{Theo quy tắc hình bình hành tại đỉnh $B$, $\overrightarrow{BA}+\overrightarrow{BC}=\overrightarrow{BD}$}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Theo quy tắc hình bình hành tại đỉnh $B$, $\overrightarrow{BA}+\overrightarrow{BC}=\overrightarrow{BD}$</div></section>
+<section class="cau" id="c2" data-n="2" data-loai="mc" data-da="A"><header><span class="so">Câu 2</span></header><div class="de">Tam giác $ABC$ có $AC=4$, $\widehat{BAC}=30^\circ$, $\widehat{ACB}=75^\circ$. Tính diện tích tam giác $ABC$.</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$S_{\triangle ABC}=4$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$S_{\triangle ABC}=8$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$S_{\triangle ABC}=4\sqrt{3}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$S_{\triangle ABC}=8\sqrt{3}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Tam giác $ABC$ có $AC=4$, $\widehat{BAC}=30^\circ$, $\widehat{ACB}=75^\circ$. Tính diện tích tam giác $ABC$.
+\choice{\True $S_{\triangle ABC}=4$.}{$S_{\triangle ABC}=8$.}{$S_{\triangle ABC}=4\sqrt{3}$.}{$S_{\triangle ABC}=8\sqrt{3}$.}
+\loigiai{$\widehat{B}=180^\circ-30^\circ-75^\circ=75^\circ=\widehat{C}$ nên tam giác cân tại $A$, $AB=AC=4$. Vậy $S=\dfrac{1}{2}\cdot4\cdot4\sin30^\circ=4$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\widehat{B}=180^\circ-30^\circ-75^\circ=75^\circ=\widehat{C}$ nên tam giác cân tại $A$, $AB=AC=4$. Vậy $S=\dfrac{1}{2}\cdot4\cdot4\sin30^\circ=4$.</div></section>
+<section class="cau" id="c3" data-n="3" data-loai="mc" data-da="A"><header><span class="so">Câu 3</span></header><div class="de">Số điểm mà sáu vận động viên bóng rổ ghi được trong một trận đấu lần lượt là: $15$; $10$; $11$; $10$; $19$; $13$. Tìm số trung bình $\overline{x}$ của mẫu số liệu trên.</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\overline{x}=13$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\overline{x}=11$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\overline{x}=12$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\overline{x}=10$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Số điểm mà sáu vận động viên bóng rổ ghi được trong một trận đấu lần lượt là: $15$; $10$; $11$; $10$; $19$; $13$. Tìm số trung bình $\overline{x}$ của mẫu số liệu trên.
+\choice{\True $\overline{x}=13$.}{$\overline{x}=11$.}{$\overline{x}=12$.}{$\overline{x}=10$.}
+\loigiai{$\overline{x}=\dfrac{15+10+11+10+19+13}{6}=\dfrac{78}{6}=13$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\overline{x}=\dfrac{15+10+11+10+19+13}{6}=\dfrac{78}{6}=13$.</div></section>
+<section class="cau" id="c4" data-n="4" data-loai="mc" data-da="B"><header><span class="so">Câu 4</span></header><div class="de">Cặp số nào sau đây là nghiệm của bất phương trình $-2x+3y-5&gt;0$?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$(0;0)$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$(-1;2)$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$(3;1)$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$(-1;1)$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cặp số nào sau đây là nghiệm của bất phương trình $-2x+3y-5&gt;0$?
+\choice{$(0;0)$.}{\True $(-1;2)$.}{$(3;1)$.}{$(-1;1)$.}
+\loigiai{Với $(-1;2)$, $-2\cdot(-1)+3\cdot2-5=3&gt;0$. Các cặp còn lại cho giá trị không dương.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Với $(-1;2)$, $-2\cdot(-1)+3\cdot2-5=3&gt;0$. Các cặp còn lại cho giá trị không dương.</div></section>
+<section class="cau" id="c5" data-n="5" data-loai="mc" data-da="D"><header><span class="so">Câu 5</span></header><div class="de">Cho tam giác đều $ABC$ cạnh $2a$ với $G$ là trọng tâm. Tính $\left|\overrightarrow{GB}+\overrightarrow{GC}\right|$.</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\dfrac{a\sqrt{3}}{3}$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\dfrac{a\sqrt{3}}{2}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$a\sqrt{3}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\dfrac{2a\sqrt{3}}{3}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho tam giác đều $ABC$ cạnh $2a$ với $G$ là trọng tâm. Tính $\left|\overrightarrow{GB}+\overrightarrow{GC}\right|$.
+\choice{$\dfrac{a\sqrt{3}}{3}$.}{$\dfrac{a\sqrt{3}}{2}$.}{$a\sqrt{3}$.}{\True $\dfrac{2a\sqrt{3}}{3}$.}
+\loigiai{Gọi $M$ là trung điểm của $BC$ thì $\overrightarrow{GB}+\overrightarrow{GC}=2\overrightarrow{GM}$. Trung tuyến $AM=a\sqrt{3}$ nên $GM=\dfrac{a\sqrt{3}}{3}$ và độ dài cần tìm là $\dfrac{2a\sqrt{3}}{3}$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi $M$ là trung điểm của $BC$ thì $\overrightarrow{GB}+\overrightarrow{GC}=2\overrightarrow{GM}$. Trung tuyến $AM=a\sqrt{3}$ nên $GM=\dfrac{a\sqrt{3}}{3}$ và độ dài cần tìm là $\dfrac{2a\sqrt{3}}{3}$.</div></section>
+<section class="cau" id="c6" data-n="6" data-loai="mc" data-da="A"><header><span class="so">Câu 6</span></header><div class="de">Cho góc $x\in(90^\circ;180^\circ)$. Hãy chọn khẳng định đúng.</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\sin x&gt;0$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\tan x+\cot x&gt;0$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\tan x&gt;0$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\cos x&gt;0$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho góc $x\in(90^\circ;180^\circ)$. Hãy chọn khẳng định đúng.
+\choice{\True $\sin x&gt;0$}{$\tan x+\cot x&gt;0$}{$\tan x&gt;0$}{$\cos x&gt;0$}
+\loigiai{Với góc tù, $\sin x&gt;0$ còn $\cos x$, $\tan x$, $\cot x$ đều âm.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Với góc tù, $\sin x&gt;0$ còn $\cos x$, $\tan x$, $\cot x$ đều âm.</div></section>
+<section class="cau" id="c7" data-n="7" data-loai="mc" data-da="D"><header><span class="so">Câu 7</span></header><div class="de">Mệnh đề phủ định của mệnh đề “$\exists x\in\mathbb{R}$, $x^2-x+7\ge0$” là</div><div class="pa cot2" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>“$\exists x\in\mathbb{R}$, $x^2-x+7&gt;0$”.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>“$\exists x\in\mathbb{R}$, $x^2-x+7&lt;0$”.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>“$\forall x\in\mathbb{R}$, $x^2-x+7\ge0$”.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>“$\forall x\in\mathbb{R}$, $x^2-x+7&lt;0$”.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Mệnh đề phủ định của mệnh đề ``$\exists x\in\mathbb{R}$, $x^2-x+7\ge0$&#x27;&#x27; là
+\choice{``$\exists x\in\mathbb{R}$, $x^2-x+7&gt;0$&#x27;&#x27;.}{``$\exists x\in\mathbb{R}$, $x^2-x+7&lt;0$&#x27;&#x27;.}{``$\forall x\in\mathbb{R}$, $x^2-x+7\ge0$&#x27;&#x27;.}{\True ``$\forall x\in\mathbb{R}$, $x^2-x+7&lt;0$&#x27;&#x27;.}
+\loigiai{Đổi $\exists$ thành $\forall$ và phủ định $\ge$ thành $&lt;$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Đổi $\exists$ thành $\forall$ và phủ định $\ge$ thành $&lt;$.</div></section>
+<section class="cau" id="c8" data-n="8" data-loai="mc" data-da="A"><header><span class="so">Câu 8</span></header><div class="de">Cho tập hợp $A=\{2;4;6;9\}$, $B=\{1;2;3;4\}$. Tập hợp $A\cap B$ bằng tập hợp nào sau đây?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\{2;4\}$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\{1;2;3;4;6;9\}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\{2\}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\{6;9\}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho tập hợp $A=\{2;4;6;9\}$, $B=\{1;2;3;4\}$. Tập hợp $A\cap B$ bằng tập hợp nào sau đây?
+\choice{\True $\{2;4\}$.}{$\{1;2;3;4;6;9\}$.}{$\{2\}$.}{$\{6;9\}$.}
+\loigiai{Phần tử chung của $A$ và $B$ là $2$ và $4$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Phần tử chung của $A$ và $B$ là $2$ và $4$.</div></section>
+<section class="cau" id="c9" data-n="9" data-loai="mc" data-da="D"><header><span class="so">Câu 9</span></header><div class="de">Cho tam giác $ABC$, mệnh đề nào sau đây đúng?</div><div class="pa cot2" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$a^2=b^2+c^2-2bc\cos C$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$a^2=b^2+c^2-2bc\cos B$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$a^2=b^2+c^2+2bc\cos A$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$a^2=b^2+c^2-2bc\cos A$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho tam giác $ABC$, mệnh đề nào sau đây đúng?
+\choice{$a^2=b^2+c^2-2bc\cos C$.}{$a^2=b^2+c^2-2bc\cos B$.}{$a^2=b^2+c^2+2bc\cos A$.}{\True $a^2=b^2+c^2-2bc\cos A$.}
+\loigiai{Đây là định lí côsin cho cạnh $a=BC$ đối diện góc $A$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Đây là định lí côsin cho cạnh $a=BC$ đối diện góc $A$.</div></section>
+<section class="cau" id="c10" data-n="10" data-loai="mc" data-da="D"><header><span class="so">Câu 10</span></header><div class="de">Cho tam giác đều $ABC$ có cạnh bằng $a$. Tính tích vô hướng $\overrightarrow{AB}\cdot\overrightarrow{AC}$.</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\overrightarrow{AB}\cdot\overrightarrow{AC}=-\dfrac{a^2\sqrt{3}}{2}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\overrightarrow{AB}\cdot\overrightarrow{AC}=-\dfrac{a^2}{2}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\overrightarrow{AB}\cdot\overrightarrow{AC}=2a^2$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\overrightarrow{AB}\cdot\overrightarrow{AC}=\dfrac{a^2}{2}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho tam giác đều $ABC$ có cạnh bằng $a$. Tính tích vô hướng $\overrightarrow{AB}\cdot\overrightarrow{AC}$.
+\choice{$\overrightarrow{AB}\cdot\overrightarrow{AC}=-\dfrac{a^2\sqrt{3}}{2}$}{$\overrightarrow{AB}\cdot\overrightarrow{AC}=-\dfrac{a^2}{2}$}{$\overrightarrow{AB}\cdot\overrightarrow{AC}=2a^2$.}{\True $\overrightarrow{AB}\cdot\overrightarrow{AC}=\dfrac{a^2}{2}$}
+\loigiai{$\overrightarrow{AB}\cdot\overrightarrow{AC}=a\cdot a\cos60^\circ=\dfrac{a^2}{2}$}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\overrightarrow{AB}\cdot\overrightarrow{AC}=a\cdot a\cos60^\circ=\dfrac{a^2}{2}$</div></section>
+<section class="cau" id="c11" data-n="11" data-loai="mc" data-da="D"><header><span class="so">Câu 11</span></header><div class="de">Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(-2;4)$, $B(1;3)$. Khoảng cách giữa hai điểm $A$ và $B$ là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$10$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\sqrt{5}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$2\sqrt{5}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\sqrt{10}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(-2;4)$, $B(1;3)$. Khoảng cách giữa hai điểm $A$ và $B$ là
+\choice{$10$.}{$\sqrt{5}$.}{$2\sqrt{5}$.}{\True $\sqrt{10}$.}
+\loigiai{$\overrightarrow{AB}=(3;-1)$ nên $AB=\sqrt{3^2+(-1)^2}=\sqrt{10}$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\overrightarrow{AB}=(3;-1)$ nên $AB=\sqrt{3^2+(-1)^2}=\sqrt{10}$.</div></section>
+<section class="cau" id="c12" data-n="12" data-loai="mc" data-da="B"><header><span class="so">Câu 12</span></header><div class="de">Điểm thi toán cuối năm của một nhóm gồm $7$ học sinh lớp $10$ là $1$; $3$; $4$; $5$; $7$; $8$; $9$. Số trung vị của dãy số liệu đã cho là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$6$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$5$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$7$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$4$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Điểm thi toán cuối năm của một nhóm gồm $7$ học sinh lớp $10$ là $1$; $3$; $4$; $5$; $7$; $8$; $9$. Số trung vị của dãy số liệu đã cho là
+\choice{$6$.}{\True $5$.}{$7$.}{$4$.}
+\loigiai{Dãy đã sắp xếp tăng dần, có $7$ giá trị nên trung vị là giá trị thứ tư, bằng $5$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Dãy đã sắp xếp tăng dần, có $7$ giá trị nên trung vị là giá trị thứ tư, bằng $5$.</div></section>
+<h2 class="phan">PHẦN II. Trắc nghiệm đúng/sai</h2>
+<section class="cau" id="c13" data-n="13" data-loai="tf" data-da="DSDS"><header><span class="so">Câu 1</span></header><div class="de">Cho tam giác $ABC$ có $\widehat{ABC}=30^\circ$, $AB=4$, $BC=5$. Xét tính đúng sai của các khẳng định sau:</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> $BC^2=AB^2+AC^2-2AB\cdot AC\cos\widehat{BAC}$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Độ dài cạnh $AC=5$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Diện tích tam giác $ABC$ là $S_{ABC}=5$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Bán kính đường tròn ngoại tiếp tam giác $ABC$ là $R=2$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho tam giác $ABC$ có $\widehat{ABC}=30^\circ$, $AB=4$, $BC=5$. Xét tính đúng sai của các khẳng định sau:
+\choiceTF
+{\True $BC^2=AB^2+AC^2-2AB\cdot AC\cos\widehat{BAC}$.}
+{Độ dài cạnh $AC=5$.}
+{\True Diện tích tam giác $ABC$ là $S_{ABC}=5$.}
+{Bán kính đường tròn ngoại tiếp tam giác $ABC$ là $R=2$.}
+\loigiai{
+\begin{itemize}
+\item Đây là định lí côsin cho cạnh $BC$: \textbf{đúng}.
+\item $AC^2=4^2+5^2-2\cdot4\cdot5\cos30^\circ=41-20\sqrt{3}$ nên $AC\approx2{,}52$: \textbf{sai}.
+\item $S=\dfrac{1}{2}\cdot4\cdot5\sin30^\circ=5$: \textbf{đúng}.
+\item Theo định lí sin, $R=\dfrac{AC}{2\sin30^\circ}=AC\approx2{,}52$: \textbf{sai}.
+\end{itemize}}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> <ul><li>Đây là định lí côsin cho cạnh $BC$: <b>đúng</b>.
+</li><li>$AC^2=4^2+5^2-2\cdot4\cdot5\cos30^\circ=41-20\sqrt{3}$ nên $AC\approx2{,}52$: <b>sai</b>.
+</li><li>$S=\dfrac{1}{2}\cdot4\cdot5\sin30^\circ=5$: <b>đúng</b>.
+</li><li>Theo định lí sin, $R=\dfrac{AC}{2\sin30^\circ}=AC\approx2{,}52$: <b>sai</b>.
+</li></ul></div></section>
+<section class="cau" id="c14" data-n="14" data-loai="tf" data-da="DDDS"><header><span class="so">Câu 2</span></header><div class="de">Một xưởng mộc chuyên sản xuất hai loại mặt hàng: tủ áo ($X$) và bàn trang điểm ($Y$). Để sản xuất $1$ chiếc tủ áo cần $3$ giờ chế biến gỗ và $1$ giờ hoàn thiện. Để sản xuất $1$ chiếc bàn trang điểm cần $1$ giờ chế biến gỗ và $1$ giờ hoàn thiện. Quỹ thời gian tối đa mỗi tháng của xưởng cho khâu chế biến gỗ là $180$ giờ và khâu hoàn thiện là $100$ giờ. Lợi nhuận khi bán $1$ chiếc tủ áo là $1{,}2$ triệu đồng, $1$ chiếc bàn trang điểm là $0{,}8$ triệu đồng. Gọi $x$ và $y$ lần lượt là số lượng tủ áo và bàn trang điểm xưởng sản xuất (giả sử bán hết hàng) trong một tháng ($x\ge0$, $y\ge0$).</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Bất phương trình biểu diễn giới hạn thời gian chế biến gỗ là $3x+y\le180$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Điểm $(30;50)$ thuộc miền nghiệm của hệ bất phương trình điều kiện bài toán.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Biểu thức biểu diễn tổng lợi nhuận thu được trong tháng (đơn vị: triệu đồng) là $F(x;y)=1{,}2x+0{,}8y$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Để thu được lợi nhuận lớn nhất, xưởng cần sản xuất $30$ chiếc tủ áo và $60$ chiếc bàn trang điểm mỗi tháng.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Một xưởng mộc chuyên sản xuất hai loại mặt hàng: tủ áo ($X$) và bàn trang điểm ($Y$). Để sản xuất $1$ chiếc tủ áo cần $3$ giờ chế biến gỗ và $1$ giờ hoàn thiện. Để sản xuất $1$ chiếc bàn trang điểm cần $1$ giờ chế biến gỗ và $1$ giờ hoàn thiện. Quỹ thời gian tối đa mỗi tháng của xưởng cho khâu chế biến gỗ là $180$ giờ và khâu hoàn thiện là $100$ giờ. Lợi nhuận khi bán $1$ chiếc tủ áo là $1{,}2$ triệu đồng, $1$ chiếc bàn trang điểm là $0{,}8$ triệu đồng. Gọi $x$ và $y$ lần lượt là số lượng tủ áo và bàn trang điểm xưởng sản xuất (giả sử bán hết hàng) trong một tháng ($x\ge0$, $y\ge0$).
+\choiceTF
+{\True Bất phương trình biểu diễn giới hạn thời gian chế biến gỗ là $3x+y\le180$.}
+{\True Điểm $(30;50)$ thuộc miền nghiệm của hệ bất phương trình điều kiện bài toán.}
+{\True Biểu thức biểu diễn tổng lợi nhuận thu được trong tháng (đơn vị: triệu đồng) là $F(x;y)=1{,}2x+0{,}8y$.}
+{Để thu được lợi nhuận lớn nhất, xưởng cần sản xuất $30$ chiếc tủ áo và $60$ chiếc bàn trang điểm mỗi tháng.}
+\loigiai{Hệ điều kiện là $\heva{&amp;3x+y\le180\\&amp;x+y\le100\\&amp;x\ge0,\ y\ge0}$. Tại $(30;50)$: $140\le180$ và $80\le100$ nên điểm này thuộc miền nghiệm. Miền nghiệm có các đỉnh $O(0;0)$, $(60;0)$, $(40;60)$, $(0;100)$; $F=1{,}2x+0{,}8y$ tại các đỉnh lần lượt bằng $0$, $72$, $96$, $80$. Lợi nhuận lớn nhất khi sản xuất $40$ tủ áo và $60$ bàn trang điểm, nên ý d) sai; ba ý còn lại đúng.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Hệ điều kiện là $\heva{&amp;3x+y\le180\\&amp;x+y\le100\\&amp;x\ge0,\ y\ge0}$. Tại $(30;50)$: $140\le180$ và $80\le100$ nên điểm này thuộc miền nghiệm. Miền nghiệm có các đỉnh $O(0;0)$, $(60;0)$, $(40;60)$, $(0;100)$; $F=1{,}2x+0{,}8y$ tại các đỉnh lần lượt bằng $0$, $72$, $96$, $80$. Lợi nhuận lớn nhất khi sản xuất $40$ tủ áo và $60$ bàn trang điểm, nên ý d) sai; ba ý còn lại đúng.</div></section>
+<section class="cau" id="c15" data-n="15" data-loai="tf" data-da="SDSD"><header><span class="so">Câu 3</span></header><div class="de">Trong mặt phẳng tọa độ $Oxy$, cho $A(-2;5)$, $B(-4;-2)$, $C(1;5)$. Khi đó:</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Tứ giác $ABCD$ là hình bình hành khi tọa độ điểm $D$ là $D(3;10)$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> $M\left(-\dfrac{1}{2};5\right)$ là tọa độ trung điểm của cạnh $AC$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> $\widehat{ACB}=45^\circ$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Ba điểm $A$, $B$, $C$ không thẳng hàng.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Trong mặt phẳng tọa độ $Oxy$, cho $A(-2;5)$, $B(-4;-2)$, $C(1;5)$. Khi đó:
+\choiceTF
+{Tứ giác $ABCD$ là hình bình hành khi tọa độ điểm $D$ là $D(3;10)$.}
+{\True $M\left(-\dfrac{1}{2};5\right)$ là tọa độ trung điểm của cạnh $AC$.}
+{$\widehat{ACB}=45^\circ$.}
+{\True Ba điểm $A$, $B$, $C$ không thẳng hàng.}
+\loigiai{
+\begin{itemize}
+\item $ABCD$ là hình bình hành khi $\overrightarrow{AD}=\overrightarrow{BC}=(5;7)$, tức $D(3;12)$: \textbf{sai}.
+\item Trung điểm của $AC$ là $\left(\dfrac{-2+1}{2};\dfrac{5+5}{2}\right)=\left(-\dfrac{1}{2};5\right)$: \textbf{đúng}.
+\item $\overrightarrow{CA}=(-3;0)$, $\overrightarrow{CB}=(-5;-7)$ nên $\cos\widehat{ACB}=\dfrac{15}{3\sqrt{74}}\approx0{,}58$, suy ra $\widehat{ACB}\approx54{,}5^\circ$: \textbf{sai}.
+\item $\overrightarrow{AB}=(-2;-7)$ và $\overrightarrow{AC}=(3;0)$ không cùng phương: \textbf{đúng}.
+\end{itemize}}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> <ul><li>$ABCD$ là hình bình hành khi $\overrightarrow{AD}=\overrightarrow{BC}=(5;7)$, tức $D(3;12)$: <b>sai</b>.
+</li><li>Trung điểm của $AC$ là $\left(\dfrac{-2+1}{2};\dfrac{5+5}{2}\right)=\left(-\dfrac{1}{2};5\right)$: <b>đúng</b>.
+</li><li>$\overrightarrow{CA}=(-3;0)$, $\overrightarrow{CB}=(-5;-7)$ nên $\cos\widehat{ACB}=\dfrac{15}{3\sqrt{74}}\approx0{,}58$, suy ra $\widehat{ACB}\approx54{,}5^\circ$: <b>sai</b>.
+</li><li>$\overrightarrow{AB}=(-2;-7)$ và $\overrightarrow{AC}=(3;0)$ không cùng phương: <b>đúng</b>.
+</li></ul></div></section>
+<section class="cau" id="c16" data-n="16" data-loai="tf" data-da="DSDS"><header><span class="so">Câu 4</span></header><div class="de">Lớp $10A$ có tất cả $42$ học sinh, trong đó có $15$ học sinh chỉ thích bóng đá, $16$ học sinh chỉ thích chơi cầu lông và số học sinh còn lại thích chơi cả hai môn thể thao nói trên. Xét tính đúng sai của các khẳng định sau:</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Có $11$ học sinh thích chơi cả hai môn cầu lông và bóng đá.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Có $25$ học sinh thích bóng đá.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Có $27$ học sinh thích cầu lông.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Có $30$ học sinh thích chơi cầu lông hoặc bóng đá.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Lớp $10A$ có tất cả $42$ học sinh, trong đó có $15$ học sinh chỉ thích bóng đá, $16$ học sinh chỉ thích chơi cầu lông và số học sinh còn lại thích chơi cả hai môn thể thao nói trên. Xét tính đúng sai của các khẳng định sau:
+\choiceTF
+{\True Có $11$ học sinh thích chơi cả hai môn cầu lông và bóng đá.}
+{Có $25$ học sinh thích bóng đá.}
+{\True Có $27$ học sinh thích cầu lông.}
+{Có $30$ học sinh thích chơi cầu lông hoặc bóng đá.}
+\loigiai{Số học sinh thích cả hai môn là $42-15-16=11$. Số học sinh thích bóng đá là $15+11=26$, thích cầu lông là $16+11=27$, và cả $42$ học sinh đều thích ít nhất một môn.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Số học sinh thích cả hai môn là $42-15-16=11$. Số học sinh thích bóng đá là $15+11=26$, thích cầu lông là $16+11=27$, và cả $42$ học sinh đều thích ít nhất một môn.</div></section>
+<h2 class="phan">PHẦN III. Trả lời ngắn</h2>
+<section class="cau" id="c17" data-n="17" data-loai="sa" data-da="2046"><header><span class="so">Câu 1</span></header><div class="de">Cho tứ giác $ABCD$. Gọi $G$ là trọng tâm của tam giác $ACD$, $I$ là điểm trên $GB$ thỏa $2\overrightarrow{IB}+3\overrightarrow{IG}=\vec{0}$. Với mọi điểm $M$ ta luôn có $\overrightarrow{MA}+2\overrightarrow{MB}+\overrightarrow{MC}+\overrightarrow{MD}=x\overrightarrow{MI}$. Tính giá trị biểu thức $T=4x+2026$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 1"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho tứ giác $ABCD$. Gọi $G$ là trọng tâm của tam giác $ACD$, $I$ là điểm trên $GB$ thỏa $2\overrightarrow{IB}+3\overrightarrow{IG}=\vec{0}$. Với mọi điểm $M$ ta luôn có $\overrightarrow{MA}+2\overrightarrow{MB}+\overrightarrow{MC}+\overrightarrow{MD}=x\overrightarrow{MI}$. Tính giá trị biểu thức $T=4x+2026$.
+\shortans{$2046$}
+\loigiai{$G$ là trọng tâm tam giác $ACD$ nên $\overrightarrow{MA}+\overrightarrow{MC}+\overrightarrow{MD}=3\overrightarrow{MG}$. Do đó vế trái bằng $3\overrightarrow{MG}+2\overrightarrow{MB}=3(\overrightarrow{MI}+\overrightarrow{IG})+2(\overrightarrow{MI}+\overrightarrow{IB})=5\overrightarrow{MI}$ vì $3\overrightarrow{IG}+2\overrightarrow{IB}=\vec{0}$. Vậy $x=5$ và $T=4\cdot5+2026=2046$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $G$ là trọng tâm tam giác $ACD$ nên $\overrightarrow{MA}+\overrightarrow{MC}+\overrightarrow{MD}=3\overrightarrow{MG}$. Do đó vế trái bằng $3\overrightarrow{MG}+2\overrightarrow{MB}=3(\overrightarrow{MI}+\overrightarrow{IG})+2(\overrightarrow{MI}+\overrightarrow{IB})=5\overrightarrow{MI}$ vì $3\overrightarrow{IG}+2\overrightarrow{IB}=\vec{0}$. Vậy $x=5$ và $T=4\cdot5+2026=2046$.</div></section>
+<section class="cau" id="c18" data-n="18" data-loai="sa" data-da="7,7"><header><span class="so">Câu 2</span></header><div class="de">Cho tam giác $ABC$ vuông tại $A$ có $AB=3$, $AC=4$. Trên đoạn thẳng $BC$ lấy điểm $M$ sao cho $MB=2MC$. Tính tích vô hướng $\overrightarrow{AM}\cdot\overrightarrow{BC}$ (kết quả làm tròn đến hàng phần mười).</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 2"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho tam giác $ABC$ vuông tại $A$ có $AB=3$, $AC=4$. Trên đoạn thẳng $BC$ lấy điểm $M$ sao cho $MB=2MC$. Tính tích vô hướng $\overrightarrow{AM}\cdot\overrightarrow{BC}$ (kết quả làm tròn đến hàng phần mười).
+\shortans{$7{,}7$}
+\loigiai{Đặt $A(0;0)$, $B(3;0)$, $C(0;4)$. Vì $MB=2MC$ nên $\overrightarrow{BM}=\dfrac{2}{3}\overrightarrow{BC}=\left(-2;\dfrac{8}{3}\right)$, suy ra $M\left(1;\dfrac{8}{3}\right)$. Vậy $\overrightarrow{AM}\cdot\overrightarrow{BC}=-3+\dfrac{32}{3}=\dfrac{23}{3}\approx7{,}7$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Đặt $A(0;0)$, $B(3;0)$, $C(0;4)$. Vì $MB=2MC$ nên $\overrightarrow{BM}=\dfrac{2}{3}\overrightarrow{BC}=\left(-2;\dfrac{8}{3}\right)$, suy ra $M\left(1;\dfrac{8}{3}\right)$. Vậy $\overrightarrow{AM}\cdot\overrightarrow{BC}=-3+\dfrac{32}{3}=\dfrac{23}{3}\approx7{,}7$.</div></section>
+<section class="cau" id="c19" data-n="19" data-loai="sa" data-da="53,4"><header><span class="so">Câu 3</span></header><div class="de">Để đo chiều cao $CD$ (tính từ mặt đất $C$ đến tâm trục cánh quạt $D$) của một trụ tuabin điện gió ngoài đồng bằng, hai nhóm kỹ thuật đặt hai giác kế có cùng chiều cao $1{,}6$ m tại hai vị trí $A$ và $B$ nằm ở hai phía chân trụ $C$ sao cho $A$, $C$, $B$ thẳng hàng và cách nhau $AB=120$ m. Gọi $A_1$, $B_1$ là vị trí ống ngắm của hai giác kế và $C_1$ là giao điểm của đoạn thẳng ngang $A_1B_1$ với thân trụ $CD$. Kết quả đo được là $\widehat{DA_1C_1}=38^\circ$ và $\widehat{DB_1C_1}=44^\circ$. Tính chiều cao $CD$ của trụ tuabin điện gió theo đơn vị m (làm tròn kết quả đến một chữ số sau dấu phẩy).
+<div class="giua">
+<span class="hinh"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Hình vẽ" style="width:26.72em" viewBox="0 0 292.6 166.2">
+<defs>
+<g>
+<g id="hca37eea1e0-glyph-0-0">
+<path d="M 2.921875 -6.34375 C 2.921875 -6.59375 2.921875 -6.609375 2.6875 -6.609375 C 2.078125 -5.96875 1.203125 -5.96875 0.890625 -5.96875 L 0.890625 -5.671875 C 1.078125 -5.671875 1.671875 -5.671875 2.1875 -5.921875 L 2.1875 -0.78125 C 2.1875 -0.421875 2.15625 -0.3125 1.265625 -0.3125 L 0.9375 -0.3125 L 0.9375 0 C 1.296875 -0.03125 2.15625 -0.03125 2.546875 -0.03125 C 2.953125 -0.03125 3.8125 -0.03125 4.15625 0 L 4.15625 -0.3125 L 3.84375 -0.3125 C 2.953125 -0.3125 2.921875 -0.421875 2.921875 -0.78125 Z M 2.921875 -6.34375 "/>
+</g>
+<g id="hca37eea1e0-glyph-0-1">
+<path d="M 1.3125 -3.25 L 1.3125 -3.5 C 1.3125 -6 2.546875 -6.359375 3.046875 -6.359375 C 3.28125 -6.359375 3.703125 -6.296875 3.921875 -5.96875 C 3.765625 -5.96875 3.375 -5.96875 3.375 -5.515625 C 3.375 -5.203125 3.609375 -5.0625 3.828125 -5.0625 C 3.984375 -5.0625 4.28125 -5.15625 4.28125 -5.53125 C 4.28125 -6.125 3.84375 -6.609375 3.03125 -6.609375 C 1.75 -6.609375 0.421875 -5.328125 0.421875 -3.140625 C 0.421875 -0.484375 1.5625 0.21875 2.484375 0.21875 C 3.59375 0.21875 4.53125 -0.71875 4.53125 -2.03125 C 4.53125 -3.28125 3.65625 -4.234375 2.546875 -4.234375 C 1.875 -4.234375 1.515625 -3.734375 1.3125 -3.25 Z M 2.484375 -0.0625 C 1.859375 -0.0625 1.5625 -0.65625 1.515625 -0.796875 C 1.328125 -1.265625 1.328125 -2.0625 1.328125 -2.25 C 1.328125 -3.015625 1.640625 -4.015625 2.546875 -4.015625 C 2.703125 -4.015625 3.15625 -4.015625 3.46875 -3.390625 C 3.640625 -3.03125 3.640625 -2.515625 3.640625 -2.03125 C 3.640625 -1.5625 3.640625 -1.0625 3.46875 -0.703125 C 3.171875 -0.109375 2.71875 -0.0625 2.484375 -0.0625 Z M 2.484375 -0.0625 "/>
+</g>
+<g id="hca37eea1e0-glyph-0-2">
+<path d="M 1.265625 -0.765625 L 2.3125 -1.78125 C 3.859375 -3.15625 4.453125 -3.6875 4.453125 -4.6875 C 4.453125 -5.8125 3.5625 -6.609375 2.34375 -6.609375 C 1.234375 -6.609375 0.5 -5.6875 0.5 -4.8125 C 0.5 -4.25 0.984375 -4.25 1.015625 -4.25 C 1.1875 -4.25 1.53125 -4.375 1.53125 -4.78125 C 1.53125 -5.046875 1.359375 -5.296875 1.015625 -5.296875 C 0.9375 -5.296875 0.90625 -5.296875 0.890625 -5.28125 C 1.109375 -5.9375 1.640625 -6.296875 2.21875 -6.296875 C 3.125 -6.296875 3.546875 -5.5 3.546875 -4.6875 C 3.546875 -3.890625 3.0625 -3.109375 2.515625 -2.484375 L 0.609375 -0.359375 C 0.5 -0.265625 0.5 -0.234375 0.5 0 L 4.171875 0 L 4.453125 -1.71875 L 4.203125 -1.71875 C 4.15625 -1.421875 4.09375 -0.984375 3.984375 -0.84375 C 3.921875 -0.765625 3.265625 -0.765625 3.046875 -0.765625 Z M 1.265625 -0.765625 "/>
+</g>
+<g id="hca37eea1e0-glyph-0-3">
+<path d="M 4.5625 -3.171875 C 4.5625 -3.96875 4.515625 -4.765625 4.171875 -5.5 C 3.703125 -6.453125 2.890625 -6.609375 2.484375 -6.609375 C 1.890625 -6.609375 1.15625 -6.34375 0.75 -5.421875 C 0.4375 -4.75 0.390625 -3.96875 0.390625 -3.171875 C 0.390625 -2.4375 0.421875 -1.53125 0.828125 -0.78125 C 1.265625 0.015625 1.984375 0.21875 2.46875 0.21875 C 3 0.21875 3.765625 0.015625 4.203125 -0.9375 C 4.515625 -1.625 4.5625 -2.390625 4.5625 -3.171875 Z M 2.46875 0 C 2.078125 0 1.5 -0.25 1.3125 -1.203125 C 1.203125 -1.796875 1.203125 -2.703125 1.203125 -3.296875 C 1.203125 -3.921875 1.203125 -4.578125 1.296875 -5.125 C 1.484375 -6.296875 2.21875 -6.390625 2.46875 -6.390625 C 2.796875 -6.390625 3.453125 -6.21875 3.640625 -5.234375 C 3.734375 -4.671875 3.734375 -3.921875 3.734375 -3.296875 C 3.734375 -2.546875 3.734375 -1.875 3.625 -1.234375 C 3.484375 -0.296875 2.921875 0 2.46875 0 Z M 2.46875 0 "/>
+</g>
+<g id="hca37eea1e0-glyph-0-4">
+<path d="M 2.875 -3.5 C 3.6875 -3.765625 4.265625 -4.453125 4.265625 -5.234375 C 4.265625 -6.046875 3.390625 -6.609375 2.4375 -6.609375 C 1.4375 -6.609375 0.6875 -6.015625 0.6875 -5.265625 C 0.6875 -4.9375 0.90625 -4.75 1.1875 -4.75 C 1.5 -4.75 1.703125 -4.953125 1.703125 -5.25 C 1.703125 -5.75 1.234375 -5.75 1.078125 -5.75 C 1.390625 -6.234375 2.046875 -6.359375 2.40625 -6.359375 C 2.8125 -6.359375 3.359375 -6.140625 3.359375 -5.25 C 3.359375 -5.125 3.328125 -4.546875 3.078125 -4.125 C 2.78125 -3.640625 2.4375 -3.609375 2.1875 -3.609375 C 2.109375 -3.59375 1.875 -3.578125 1.8125 -3.578125 C 1.71875 -3.5625 1.65625 -3.546875 1.65625 -3.453125 C 1.65625 -3.34375 1.71875 -3.34375 1.890625 -3.34375 L 2.328125 -3.34375 C 3.140625 -3.34375 3.515625 -2.671875 3.515625 -1.703125 C 3.515625 -0.34375 2.828125 -0.0625 2.390625 -0.0625 C 1.96875 -0.0625 1.21875 -0.234375 0.875 -0.8125 C 1.21875 -0.765625 1.53125 -0.984375 1.53125 -1.359375 C 1.53125 -1.71875 1.265625 -1.921875 0.96875 -1.921875 C 0.734375 -1.921875 0.421875 -1.78125 0.421875 -1.34375 C 0.421875 -0.4375 1.34375 0.21875 2.421875 0.21875 C 3.625 0.21875 4.53125 -0.6875 4.53125 -1.703125 C 4.53125 -2.515625 3.90625 -3.28125 2.875 -3.5 Z M 2.875 -3.5 "/>
+</g>
+<g id="hca37eea1e0-glyph-0-5">
+<path d="M 1.625 -4.53125 C 1.15625 -4.828125 1.125 -5.171875 1.125 -5.34375 C 1.125 -5.9375 1.765625 -6.359375 2.46875 -6.359375 C 3.1875 -6.359375 3.828125 -5.84375 3.828125 -5.125 C 3.828125 -4.5625 3.4375 -4.09375 2.84375 -3.734375 Z M 3.0625 -3.59375 C 3.78125 -3.953125 4.265625 -4.46875 4.265625 -5.125 C 4.265625 -6.046875 3.390625 -6.609375 2.484375 -6.609375 C 1.484375 -6.609375 0.6875 -5.875 0.6875 -4.953125 C 0.6875 -4.765625 0.703125 -4.328125 1.125 -3.859375 C 1.234375 -3.734375 1.59375 -3.5 1.84375 -3.328125 C 1.265625 -3.03125 0.421875 -2.484375 0.421875 -1.5 C 0.421875 -0.453125 1.421875 0.21875 2.46875 0.21875 C 3.59375 0.21875 4.53125 -0.609375 4.53125 -1.671875 C 4.53125 -2.03125 4.421875 -2.46875 4.046875 -2.890625 C 3.859375 -3.09375 3.703125 -3.1875 3.0625 -3.59375 Z M 2.078125 -3.171875 L 3.296875 -2.40625 C 3.578125 -2.21875 4.03125 -1.921875 4.03125 -1.3125 C 4.03125 -0.578125 3.296875 -0.0625 2.484375 -0.0625 C 1.625 -0.0625 0.90625 -0.671875 0.90625 -1.5 C 0.90625 -2.078125 1.234375 -2.703125 2.078125 -3.171875 Z M 2.078125 -3.171875 "/>
+</g>
+<g id="hca37eea1e0-glyph-0-6">
+<path d="M 2.921875 -1.640625 L 2.921875 -0.78125 C 2.921875 -0.421875 2.890625 -0.3125 2.15625 -0.3125 L 1.953125 -0.3125 L 1.953125 0 C 2.359375 -0.03125 2.875 -0.03125 3.296875 -0.03125 C 3.703125 -0.03125 4.234375 -0.03125 4.640625 0 L 4.640625 -0.3125 L 4.4375 -0.3125 C 3.703125 -0.3125 3.6875 -0.421875 3.6875 -0.78125 L 3.6875 -1.640625 L 4.671875 -1.640625 L 4.671875 -1.9375 L 3.6875 -1.9375 L 3.6875 -6.453125 C 3.6875 -6.65625 3.6875 -6.71875 3.515625 -6.71875 C 3.4375 -6.71875 3.40625 -6.71875 3.328125 -6.59375 L 0.28125 -1.9375 L 0.28125 -1.640625 Z M 2.96875 -1.9375 L 0.5625 -1.9375 L 2.96875 -5.640625 Z M 2.96875 -1.9375 "/>
+</g>
+<g id="hca37eea1e0-glyph-1-0">
+<path d="M 2.015625 -0.015625 C 2.015625 -0.671875 1.765625 -1.046875 1.375 -1.046875 C 1.046875 -1.046875 0.859375 -0.796875 0.859375 -0.53125 C 0.859375 -0.265625 1.046875 0 1.375 0 C 1.5 0 1.625 -0.046875 1.71875 -0.125 C 1.75 -0.15625 1.765625 -0.15625 1.78125 -0.15625 C 1.78125 -0.15625 1.796875 -0.15625 1.796875 -0.015625 C 1.796875 0.71875 1.453125 1.3125 1.125 1.640625 C 1.015625 1.75 1.015625 1.78125 1.015625 1.8125 C 1.015625 1.875 1.0625 1.921875 1.109375 1.921875 C 1.21875 1.921875 2.015625 1.15625 2.015625 -0.015625 Z M 2.015625 -0.015625 "/>
+</g>
+<g id="hca37eea1e0-glyph-1-1">
+<path d="M 1.78125 -1.140625 C 1.375 -0.46875 0.984375 -0.34375 0.5625 -0.3125 C 0.4375 -0.296875 0.34375 -0.296875 0.34375 -0.109375 C 0.34375 -0.046875 0.390625 0 0.46875 0 C 0.75 0 1.046875 -0.03125 1.328125 -0.03125 C 1.65625 -0.03125 2 0 2.328125 0 C 2.375 0 2.515625 0 2.515625 -0.1875 C 2.515625 -0.296875 2.421875 -0.3125 2.34375 -0.3125 C 2.125 -0.328125 1.890625 -0.40625 1.890625 -0.65625 C 1.890625 -0.78125 1.9375 -0.890625 2.03125 -1.015625 L 2.78125 -2.296875 L 5.265625 -2.296875 C 5.28125 -2.078125 5.421875 -0.734375 5.421875 -0.640625 C 5.421875 -0.34375 4.90625 -0.3125 4.71875 -0.3125 C 4.578125 -0.3125 4.46875 -0.3125 4.46875 -0.109375 C 4.46875 0 4.59375 0 4.609375 0 C 5.015625 0 5.453125 -0.03125 5.859375 -0.03125 C 6.109375 -0.03125 6.734375 0 6.96875 0 C 7.03125 0 7.15625 0 7.15625 -0.203125 C 7.15625 -0.3125 7.046875 -0.3125 6.921875 -0.3125 C 6.3125 -0.3125 6.3125 -0.375 6.28125 -0.671875 L 5.671875 -6.859375 C 5.65625 -7.0625 5.65625 -7.109375 5.484375 -7.109375 C 5.328125 -7.109375 5.28125 -7.03125 5.234375 -6.9375 Z M 2.96875 -2.59375 L 4.921875 -5.875 L 5.234375 -2.59375 Z M 2.96875 -2.59375 "/>
+</g>
+<g id="hca37eea1e0-glyph-1-2">
+<path d="M 1.59375 -0.78125 C 1.484375 -0.390625 1.46875 -0.3125 0.6875 -0.3125 C 0.515625 -0.3125 0.421875 -0.3125 0.421875 -0.109375 C 0.421875 0 0.5 0 0.6875 0 L 4.234375 0 C 5.796875 0 6.96875 -1.171875 6.96875 -2.140625 C 6.96875 -2.859375 6.390625 -3.4375 5.421875 -3.546875 C 6.453125 -3.734375 7.5 -4.46875 7.5 -5.40625 C 7.5 -6.140625 6.84375 -6.78125 5.65625 -6.78125 L 2.328125 -6.78125 C 2.140625 -6.78125 2.03125 -6.78125 2.03125 -6.578125 C 2.03125 -6.46875 2.125 -6.46875 2.3125 -6.46875 C 2.328125 -6.46875 2.515625 -6.46875 2.6875 -6.453125 C 2.875 -6.421875 2.953125 -6.421875 2.953125 -6.296875 C 2.953125 -6.25 2.953125 -6.21875 2.921875 -6.109375 Z M 3.078125 -3.625 L 3.703125 -6.09375 C 3.796875 -6.4375 3.8125 -6.46875 4.234375 -6.46875 L 5.515625 -6.46875 C 6.390625 -6.46875 6.59375 -5.890625 6.59375 -5.453125 C 6.59375 -4.578125 5.75 -3.625 4.53125 -3.625 Z M 2.640625 -0.3125 C 2.5 -0.3125 2.484375 -0.3125 2.421875 -0.3125 C 2.328125 -0.328125 2.296875 -0.34375 2.296875 -0.421875 C 2.296875 -0.453125 2.296875 -0.46875 2.34375 -0.640625 L 3.03125 -3.40625 L 4.90625 -3.40625 C 5.859375 -3.40625 6.046875 -2.671875 6.046875 -2.25 C 6.046875 -1.265625 5.15625 -0.3125 3.984375 -0.3125 Z M 2.640625 -0.3125 "/>
+</g>
+<g id="hca37eea1e0-glyph-1-3">
+<path d="M 7.546875 -6.890625 C 7.546875 -6.921875 7.515625 -7 7.4375 -7 C 7.40625 -7 7.390625 -6.984375 7.28125 -6.875 L 6.59375 -6.109375 C 6.5 -6.25 6.046875 -7 4.9375 -7 C 2.734375 -7 0.5 -4.796875 0.5 -2.5 C 0.5 -0.859375 1.671875 0.21875 3.1875 0.21875 C 4.046875 0.21875 4.796875 -0.171875 5.328125 -0.640625 C 6.25 -1.453125 6.421875 -2.34375 6.421875 -2.375 C 6.421875 -2.484375 6.3125 -2.484375 6.296875 -2.484375 C 6.234375 -2.484375 6.1875 -2.453125 6.171875 -2.375 C 6.078125 -2.09375 5.859375 -1.390625 5.171875 -0.8125 C 4.484375 -0.265625 3.859375 -0.09375 3.34375 -0.09375 C 2.453125 -0.09375 1.40625 -0.609375 1.40625 -2.15625 C 1.40625 -2.71875 1.609375 -4.328125 2.59375 -5.484375 C 3.203125 -6.1875 4.140625 -6.6875 5.015625 -6.6875 C 6.03125 -6.6875 6.625 -5.921875 6.625 -4.765625 C 6.625 -4.375 6.59375 -4.359375 6.59375 -4.265625 C 6.59375 -4.171875 6.703125 -4.171875 6.734375 -4.171875 C 6.859375 -4.171875 6.859375 -4.1875 6.921875 -4.359375 Z M 7.546875 -6.890625 "/>
+</g>
+<g id="hca37eea1e0-glyph-1-4">
+<path d="M 1.578125 -0.78125 C 1.484375 -0.390625 1.453125 -0.3125 0.671875 -0.3125 C 0.5 -0.3125 0.390625 -0.3125 0.390625 -0.125 C 0.390625 0 0.484375 0 0.671875 0 L 3.953125 0 C 6.015625 0 7.984375 -2.09375 7.984375 -4.265625 C 7.984375 -5.671875 7.140625 -6.78125 5.640625 -6.78125 L 2.3125 -6.78125 C 2.125 -6.78125 2.015625 -6.78125 2.015625 -6.59375 C 2.015625 -6.46875 2.109375 -6.46875 2.296875 -6.46875 C 2.4375 -6.46875 2.609375 -6.453125 2.734375 -6.453125 C 2.890625 -6.421875 2.953125 -6.40625 2.953125 -6.296875 C 2.953125 -6.25 2.9375 -6.21875 2.90625 -6.109375 Z M 3.71875 -6.09375 C 3.8125 -6.4375 3.828125 -6.46875 4.25 -6.46875 L 5.3125 -6.46875 C 6.296875 -6.46875 7.109375 -5.9375 7.109375 -4.640625 C 7.109375 -4.140625 6.921875 -2.515625 6.078125 -1.421875 C 5.78125 -1.0625 5 -0.3125 3.78125 -0.3125 L 2.65625 -0.3125 C 2.515625 -0.3125 2.5 -0.3125 2.4375 -0.3125 C 2.34375 -0.328125 2.3125 -0.34375 2.3125 -0.421875 C 2.3125 -0.453125 2.3125 -0.46875 2.359375 -0.640625 Z M 3.71875 -6.09375 "/>
+</g>
+<g id="hca37eea1e0-glyph-2-0">
+<path d="M 8.0625 0 L 8.0625 -0.3125 C 7.546875 -0.3125 7.296875 -0.3125 7.296875 -0.609375 L 7.296875 -2.5 C 7.296875 -3.359375 7.296875 -3.65625 6.984375 -4.015625 C 6.84375 -4.1875 6.515625 -4.390625 5.9375 -4.390625 C 5.109375 -4.390625 4.671875 -3.796875 4.5 -3.40625 C 4.359375 -4.28125 3.625 -4.390625 3.1875 -4.390625 C 2.453125 -4.390625 2 -3.953125 1.71875 -3.34375 L 1.71875 -4.390625 L 0.3125 -4.28125 L 0.3125 -3.96875 C 1.015625 -3.96875 1.09375 -3.90625 1.09375 -3.40625 L 1.09375 -0.75 C 1.09375 -0.3125 0.984375 -0.3125 0.3125 -0.3125 L 0.3125 0 L 1.4375 -0.03125 L 2.546875 0 L 2.546875 -0.3125 C 1.890625 -0.3125 1.78125 -0.3125 1.78125 -0.75 L 1.78125 -2.578125 C 1.78125 -3.609375 2.484375 -4.171875 3.109375 -4.171875 C 3.734375 -4.171875 3.84375 -3.625 3.84375 -3.0625 L 3.84375 -0.75 C 3.84375 -0.3125 3.734375 -0.3125 3.078125 -0.3125 L 3.078125 0 L 4.203125 -0.03125 L 5.3125 0 L 5.3125 -0.3125 C 4.640625 -0.3125 4.53125 -0.3125 4.53125 -0.75 L 4.53125 -2.578125 C 4.53125 -3.609375 5.234375 -4.171875 5.875 -4.171875 C 6.5 -4.171875 6.609375 -3.625 6.609375 -3.0625 L 6.609375 -0.75 C 6.609375 -0.3125 6.5 -0.3125 5.828125 -0.3125 L 5.828125 0 L 6.953125 -0.03125 Z M 8.0625 0 "/>
+</g>
+<g id="hca37eea1e0-glyph-3-0">
+<path d="M 2.328125 -4.40625 C 2.328125 -4.59375 2.3125 -4.609375 2.109375 -4.609375 C 1.671875 -4.171875 1.046875 -4.15625 0.75 -4.15625 L 0.75 -3.90625 C 0.921875 -3.90625 1.375 -3.90625 1.765625 -4.109375 L 1.765625 -0.5625 C 1.765625 -0.34375 1.765625 -0.25 1.0625 -0.25 L 0.8125 -0.25 L 0.8125 0 C 0.921875 0 1.78125 -0.03125 2.046875 -0.03125 C 2.25 -0.03125 3.125 0 3.28125 0 L 3.28125 -0.25 L 3.015625 -0.25 C 2.328125 -0.25 2.328125 -0.34375 2.328125 -0.5625 Z M 2.328125 -4.40625 "/>
+</g>
+<g id="hca37eea1e0-glyph-4-0">
+<path d="M 3.515625 -1.734375 C 3.515625 -2.578125 2.84375 -3.21875 2.03125 -3.21875 C 1.1875 -3.21875 0.53125 -2.546875 0.53125 -1.734375 C 0.53125 -0.90625 1.203125 -0.25 2.03125 -0.25 C 2.859375 -0.25 3.515625 -0.921875 3.515625 -1.734375 Z M 2.03125 -0.59375 C 1.375 -0.59375 0.875 -1.109375 0.875 -1.734375 C 0.875 -2.375 1.390625 -2.890625 2.03125 -2.890625 C 2.671875 -2.890625 3.171875 -2.359375 3.171875 -1.734375 C 3.171875 -1.09375 2.65625 -0.59375 2.03125 -0.59375 Z M 2.03125 -0.59375 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -17.220818 -0.00180128 L 216.217764 -0.00180128 " transform="matrix(0.99521, 0, 0, -0.99521, 48.985979, 134.759926)"/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.98883 2.98883" stroke-miterlimit="10" d="M -0.00161159 19.136755 L 195.206957 19.136755 M -0.00161159 19.136755 L 107.937336 103.344835 M 195.206957 19.136755 L 107.937336 103.344835 " transform="matrix(0.99521, 0, 0, -0.99521, 48.985979, 134.759926)"/>
+<path fill="none" stroke-width="2.1918" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.937336 -0.00180128 L 107.937336 103.344835 " transform="matrix(0.99521, 0, 0, -0.99521, 48.985979, 134.759926)"/>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.937336 103.344835 L 107.917711 132.025195 M 107.937336 103.344835 L 81.129227 88.78289 M 107.937336 103.344835 L 137.002351 92.609816 " transform="matrix(0.99521, 0, 0, -0.99521, 48.985979, 134.759926)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 158.546875 31.910156 C 158.546875 30.730469 157.589844 29.769531 156.40625 29.769531 C 155.222656 29.769531 154.265625 30.730469 154.265625 31.910156 C 154.265625 33.09375 155.222656 34.054688 156.40625 34.054688 C 157.589844 34.054688 158.546875 33.09375 158.546875 31.910156 Z M 158.546875 31.910156 "/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00161159 19.136755 L -8.42085 -0.00180128 M -0.00161159 19.136755 L 8.417626 -0.00180128 M -0.00161159 19.136755 L -0.00161159 -0.00180128 " transform="matrix(0.99521, 0, 0, -0.99521, 48.985979, 134.759926)"/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 195.206957 19.136755 L 186.748468 -0.00180128 M 195.206957 19.136755 L 203.586944 -0.00180128 M 195.206957 19.136755 L 195.167706 -0.00180128 " transform="matrix(0.99521, 0, 0, -0.99521, 48.985979, 134.759926)"/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -14.543932 1.992125 L -14.543932 17.142829 " transform="matrix(0.99521, 0, 0, -0.99521, 48.985979, 134.759926)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 34.511719 134.761719 L 36.101562 131.585938 L 34.511719 132.777344 L 32.925781 131.585938 "/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 34.511719 115.71875 L 32.925781 118.890625 L 34.511719 117.699219 L 36.101562 118.890625 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-0-0" x="6.780355" y="127.469598"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-1-0" x="11.737832" y="127.469598"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-0-1" x="14.491985" y="127.469598"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-2-0" x="22.75113" y="127.469598"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 209.710026 1.992125 L 209.710026 17.142829 " transform="matrix(0.99521, 0, 0, -0.99521, 48.985979, 134.759926)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 257.691406 134.761719 L 259.277344 131.585938 L 257.691406 132.777344 L 256.105469 131.585938 "/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 257.691406 115.71875 L 256.105469 118.890625 L 257.691406 117.699219 L 259.277344 118.890625 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-0-0" x="261.194787" y="127.469598"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-1-0" x="266.152264" y="127.469598"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-0-1" x="268.906417" y="127.469598"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-2-0" x="277.165562" y="127.469598"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 1.992315 -14.540196 L 193.177705 -14.540196 " transform="matrix(0.99521, 0, 0, -0.99521, 48.985979, 134.759926)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 48.984375 149.230469 L 52.160156 150.820312 L 50.96875 149.230469 L 52.160156 147.644531 "/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 243.21875 149.230469 L 240.046875 147.644531 L 241.238281 149.230469 L 240.046875 150.820312 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-0-0" x="132.886157" y="159.125035"/>
+<use xlink:href="#hca37eea1e0-glyph-0-2" x="137.843615" y="159.125035"/>
+<use xlink:href="#hca37eea1e0-glyph-0-3" x="142.801072" y="159.125035"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-2-0" x="151.060247" y="159.125035"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.917711 26.021298 L 114.806178 26.021298 L 114.806178 19.13283 " transform="matrix(0.99521, 0, 0, -0.99521, 48.985979, 134.759926)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-1-1" x="33.598715" y="110.723724"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-3-0" x="41.034921" y="112.210945"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-1-2" x="246.759003" y="110.723724"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-3-0" x="254.279563" y="112.210945"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-1-1" x="45.267836" y="145.038132"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-1-3" x="152.508177" y="145.038132"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-1-2" x="239.247012" y="145.038132"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-1-3" x="159.908964" y="125.99212"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-3-0" x="166.995363" y="127.479341"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-1-4" x="159.908964" y="35.298969"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-0-4" x="62.696235" y="110.752346"/>
+<use xlink:href="#hca37eea1e0-glyph-0-5" x="67.653692" y="110.752346"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-4-0" x="72.611179" y="107.154305"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-0-6" x="215.036419" y="110.752346"/>
+<use xlink:href="#hca37eea1e0-glyph-0-6" x="219.993876" y="110.752346"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hca37eea1e0-glyph-4-0" x="224.951363" y="107.154305"/>
+</g>
+</svg>
+</span>
+</div></div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 3"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Để đo chiều cao $CD$ (tính từ mặt đất $C$ đến tâm trục cánh quạt $D$) của một trụ tuabin điện gió ngoài đồng bằng, hai nhóm kỹ thuật đặt hai giác kế có cùng chiều cao $1{,}6$ m tại hai vị trí $A$ và $B$ nằm ở hai phía chân trụ $C$ sao cho $A$, $C$, $B$ thẳng hàng và cách nhau $AB=120$ m. Gọi $A_1$, $B_1$ là vị trí ống ngắm của hai giác kế và $C_1$ là giao điểm của đoạn thẳng ngang $A_1B_1$ với thân trụ $CD$. Kết quả đo được là $\widehat{DA_1C_1}=38^\circ$ và $\widehat{DB_1C_1}=44^\circ$. Tính chiều cao $CD$ của trụ tuabin điện gió theo đơn vị m (làm tròn kết quả đến một chữ số sau dấu phẩy).
+\begin{center}
+\begin{tikzpicture}[&gt;=stealth,scale=1.35,line join=round]
+\coordinate (A) at (0,0); \coordinate (C) at (2.82,0); \coordinate (B) at (5.10,0);
+\coordinate (A1) at (0,0.5); \coordinate (C1) at (2.82,0.5); \coordinate (B1) at (5.10,0.5);
+\coordinate (D) at (2.82,2.70);
+\draw[thick] (-0.45,0)--(5.65,0);
+\draw[dashed] (A1)--(B1) (A1)--(D) (B1)--(D);
+\draw[line width=2.2pt] (C)--(D);
+\draw[thick] (D)--(2.82,3.45) (D)--(2.12,2.32) (D)--(3.58,2.42);
+\fill (D) circle (1.6pt);
+\draw (A1)--(-0.22,0) (A1)--(0.22,0) (A1)--(0,0);
+\draw (B1)--(4.88,0) (B1)--(5.32,0) (B1)--(5.10,0);
+\draw[&lt;-&gt;] (-0.38,0)--(-0.38,0.5) node[midway,left]{$1{,}6$ m};
+\draw[&lt;-&gt;] (5.48,0)--(5.48,0.5) node[midway,right]{$1{,}6$ m};
+\draw[&lt;-&gt;] (0,-0.38)--(5.10,-0.38) node[midway,below]{$120$ m};
+\draw (2.82,0.68)--(3.00,0.68)--(3.00,0.5);
+\node[above left] at (A1){$A_1$}; \node[above right] at (B1){$B_1$};
+\node[below] at (A){$A$}; \node[below] at (C){$C$}; \node[below] at (B){$B$};
+\node[below right] at (C1){$C_1$}; \node[right] at (D){$D$};
+\node at (0.55,0.72){$38^\circ$}; \node at (4.55,0.72){$44^\circ$};
+\end{tikzpicture}
+\end{center}
+\shortans{$53{,}4$}
+\loigiai{Đặt $C_1D=h$. Trong hai tam giác vuông $DC_1A_1$ và $DC_1B_1$, $A_1C_1=\dfrac{h}{\tan38^\circ}$ và $B_1C_1=\dfrac{h}{\tan44^\circ}$. Vì $A_1C_1+B_1C_1=120$ nên $h=\dfrac{120}{\dfrac{1}{\tan38^\circ}+\dfrac{1}{\tan44^\circ}}\approx51{,}83$. Vậy $CD=h+1{,}6\approx53{,}4$ m.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Đặt $C_1D=h$. Trong hai tam giác vuông $DC_1A_1$ và $DC_1B_1$, $A_1C_1=\dfrac{h}{\tan38^\circ}$ và $B_1C_1=\dfrac{h}{\tan44^\circ}$. Vì $A_1C_1+B_1C_1=120$ nên $h=\dfrac{120}{\dfrac{1}{\tan38^\circ}+\dfrac{1}{\tan44^\circ}}\approx51{,}83$. Vậy $CD=h+1{,}6\approx53{,}4$ m.</div></section>
+<section class="cau" id="c20" data-n="20" data-loai="sa" data-da="14"><header><span class="so">Câu 4</span></header><div class="de">Một xưởng thủ công đóng gói hai loại hộp quà $A$ và $B$, mỗi ca làm việc được phân bổ tối đa $24$ g tinh dầu thơm, $9$ cốc sáp nến và $210$ g hạt trang trí. Để hoàn thiện một hộp quà loại $A$ cần $1$ cốc sáp nến, $30$ g hạt trang trí và $1$ g tinh dầu thơm. Để hoàn thiện một hộp quà loại $B$ cần $1$ cốc sáp nến, $10$ g hạt trang trí và $4$ g tinh dầu thơm. Mỗi hộp quà loại $A$ mang lại $6$ điểm thưởng, mỗi hộp quà loại $B$ mang lại $8$ điểm thưởng. Để đạt được số điểm thưởng cao nhất, xưởng cần đóng gói $a$ hộp quà loại $A$ và $b$ hộp quà loại $B$. Tính $a+2b$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 4"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Một xưởng thủ công đóng gói hai loại hộp quà $A$ và $B$, mỗi ca làm việc được phân bổ tối đa $24$ g tinh dầu thơm, $9$ cốc sáp nến và $210$ g hạt trang trí. Để hoàn thiện một hộp quà loại $A$ cần $1$ cốc sáp nến, $30$ g hạt trang trí và $1$ g tinh dầu thơm. Để hoàn thiện một hộp quà loại $B$ cần $1$ cốc sáp nến, $10$ g hạt trang trí và $4$ g tinh dầu thơm. Mỗi hộp quà loại $A$ mang lại $6$ điểm thưởng, mỗi hộp quà loại $B$ mang lại $8$ điểm thưởng. Để đạt được số điểm thưởng cao nhất, xưởng cần đóng gói $a$ hộp quà loại $A$ và $b$ hộp quà loại $B$. Tính $a+2b$.
+\shortans{$14$}
+\loigiai{Gọi $x$, $y$ là số hộp loại $A$, $B$. Ta có $x+4y\le24$, $x+y\le9$, $30x+10y\le210$, $x\ge0$, $y\ge0$. Miền nghiệm là ngũ giác có các đỉnh $O(0;0)$, $(7;0)$, $(6;3)$, $(4;5)$, $(0;6)$. Điểm thưởng $F=6x+8y$ tại các đỉnh lần lượt bằng $0$, $42$, $60$, $64$, $48$, lớn nhất tại $(4;5)$. Vậy $a=4$, $b=5$ và $a+2b=14$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi $x$, $y$ là số hộp loại $A$, $B$. Ta có $x+4y\le24$, $x+y\le9$, $30x+10y\le210$, $x\ge0$, $y\ge0$. Miền nghiệm là ngũ giác có các đỉnh $O(0;0)$, $(7;0)$, $(6;3)$, $(4;5)$, $(0;6)$. Điểm thưởng $F=6x+8y$ tại các đỉnh lần lượt bằng $0$, $42$, $60$, $64$, $48$, lớn nhất tại $(4;5)$. Vậy $a=4$, $b=5$ và $a+2b=14$.</div></section>
+<section class="cau" id="c21" data-n="21" data-loai="sa" data-da="1"><header><span class="so">Câu 5</span></header><div class="de">Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(4;-2)$ và $B(10;4)$. Tìm tung độ điểm $M$ nằm trên trục tung để $\left|\overrightarrow{MA}+\overrightarrow{MB}\right|$ đạt giá trị nhỏ nhất.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 5"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(4;-2)$ và $B(10;4)$. Tìm tung độ điểm $M$ nằm trên trục tung để $\left|\overrightarrow{MA}+\overrightarrow{MB}\right|$ đạt giá trị nhỏ nhất.
+\shortans{$1$}
+\loigiai{Gọi $I$ là trung điểm của $AB$ thì $I(7;1)$ và $\overrightarrow{MA}+\overrightarrow{MB}=2\overrightarrow{MI}$. Độ dài này nhỏ nhất khi $M$ là hình chiếu của $I$ lên trục tung, tức $M(0;1)$. Tung độ cần tìm là $1$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi $I$ là trung điểm của $AB$ thì $I(7;1)$ và $\overrightarrow{MA}+\overrightarrow{MB}=2\overrightarrow{MI}$. Độ dài này nhỏ nhất khi $M$ là hình chiếu của $I$ lên trục tung, tức $M(0;1)$. Tung độ cần tìm là $1$.</div></section>
+<section class="cau" id="c22" data-n="22" data-loai="sa" data-da="40"><header><span class="so">Câu 6</span></header><div class="de">Một lớp $10A$ có $25$ học sinh chơi cờ vua, $23$ học sinh chơi cờ tướng, $14$ học sinh chơi cả cờ vua và cờ tướng, $6$ học sinh không chơi môn nào trong hai môn trên. Tìm sĩ số của lớp $10A$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 6"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Một lớp $10A$ có $25$ học sinh chơi cờ vua, $23$ học sinh chơi cờ tướng, $14$ học sinh chơi cả cờ vua và cờ tướng, $6$ học sinh không chơi môn nào trong hai môn trên. Tìm sĩ số của lớp $10A$.
+\shortans{$40$}
+\loigiai{Số học sinh chơi ít nhất một môn là $25+23-14=34$. Cộng thêm $6$ học sinh không chơi môn nào được sĩ số $40$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Số học sinh chơi ít nhất một môn là $25+23-14=34$. Cộng thêm $6$ học sinh không chơi môn nào được sĩ số $40$.</div></section>
+</main>
+<footer>Nguồn đề: THPT Nguyễn Hữu Cảnh (TP.HCM), qua tuhoc.com.vn</footer>
+<script id="du-lieu" type="application/json">{"ban": "bai-giang", "ma": "hk1-toan10-nguyen-huu-canh-312", "ten": "HK1 TOÁN 10 — THPT NGUYỄN HỮU CẢNH (TP.HCM) 2026-2027 — MÃ ĐỀ 312", "phut": 90, "gas": "", "tong": 10.0, "coTuLuan": false}</script>
+<script>
+(function(){
+'use strict';
+var D=JSON.parse(document.getElementById('du-lieu').textContent),than=document.getElementById('than'),cc=document.getElementById('cong-cu');
+var CAU=[].slice.call(document.querySelectorAll('.cau'));
+var KHOA='de-toan:'+location.pathname+':'+D.ma+':'+D.ban;
+function doc(){try{return JSON.parse(localStorage.getItem(KHOA)||'null')}catch(e){return null}}
+function ghi(o){try{localStorage.setItem(KHOA,JSON.stringify(o))}catch(e){}}
+function tao(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function nut(x,f,cha,c){var b=tao('button',c,x);b.type='button';b.addEventListener('click',f);(cha||cc).append(b);return b}
+function so(v){return String(v).replace(/\s/g,'').replace('−','-').replace(',','.')}
+function bang(a,b){a=so(a);b=so(b);if(a==='')return false;return a===b||(!isNaN(a)&&!isNaN(b)&&Math.abs(a-b)<1e-9)}
+/* đọc / đặt câu trả lời của một câu */
+function lay(c){var l=c.dataset.loai,x;
+  if(l==='mc'){x=c.querySelector('.p.chon');return x?x.dataset.k:''}
+  if(l==='tf')return [].map.call(c.querySelectorAll('.y'),function(y){var b=y.querySelector('.chon');return b?b.dataset.k:'-'}).join('');
+  x=c.querySelector('input,textarea');return x?x.value.trim():''}
+function dat(c,v){var l=c.dataset.loai;if(!v)return;
+  if(l==='mc'){var p=c.querySelector('.p[data-k="'+v+'"]');if(p)p.classList.add('chon')}
+  else if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){var b=y.querySelector('[data-k="'+v[i]+'"]');if(b)b.classList.add('chon')});
+  else c.querySelector('input,textarea').value=v}
+function daLam(c){var v=lay(c);return c.dataset.loai==='tf'?/[DS]/.test(v):v!==''}
+function diemCau(l,v,k){
+  if(l==='mc')return v===k?.25:0;
+  if(l==='sa')return bang(v,k)?.5:0;
+  if(l==='tf'){var n=0;for(var i=0;i<4;i++)n+=v[i]===k[i];return [0,.1,.25,.5,1][n]}
+  return 0}
+function chuDA(l,k){return l==='tf'?k.split('').map(function(x,i){return 'abcd'[i]+') '+(x==='D'?'Đúng':'Sai')}).join(' · '):k}
+/* tô đúng/sai; lo = lộ cả đáp án đúng */
+function to(c,lo){var l=c.dataset.loai,k=c.dataset.da,v=lay(c);
+  if(l==='mc')c.querySelectorAll('.p').forEach(function(p){p.classList.toggle('dung',p.dataset.k===k&&(lo||v===k));p.classList.toggle('sai',p.dataset.k===v&&v!==k)});
+  if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){y.querySelectorAll('button').forEach(function(b){var ch=b.classList.contains('chon');b.classList.toggle('dung',b.dataset.k===k[i]&&(lo||ch));b.classList.toggle('sai',ch&&b.dataset.k!==k[i])})});
+  if(l==='sa'){var i=c.querySelector('input');i.classList.toggle('dung',bang(v,k));i.classList.toggle('sai',v!==''&&!bang(v,k))}}
+function boTo(c){c.querySelectorAll('.dung,.sai').forEach(function(x){x.classList.remove('dung','sai')});var b=c.querySelector('.bao');if(b)b.textContent=''}
+function dungHet(c){var l=c.dataset.loai;return l==='tf'?lay(c)===c.dataset.da:l==='sa'?bang(lay(c),c.dataset.da):lay(c)===c.dataset.da}
+var khoa=false,saiKhiDoi=function(){};
+than.addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;var c=b.closest('.cau');if(!c)return;
+  if(b.classList.contains('p')){
+    if(khoa||c.dataset.xong)return;
+    c.querySelectorAll('.p').forEach(function(x){x.classList.toggle('chon',x===b)});
+    if(D.ban!=='lam-bai')kiem(c);saiKhiDoi(c);
+  }else if(b.parentNode.classList.contains('nut2')){
+    if(khoa||c.dataset.xong)return;
+    boTo(c);b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('chon',x===b)});saiKhiDoi(c);
+  }else if(b.classList.contains('kt'))kiem(c);
+  else if(b.classList.contains('hd')){to(c,true);c.querySelector('.bao').textContent='Đáp án: '+chuDA(c.dataset.loai,c.dataset.da)}
+  else if(b.classList.contains('lgb'))moLG(c,c.querySelector('.lg').hidden);
+  else if(b.classList.contains('tex')){var t='\\begin{ex}'+b.dataset.tex+'\n\\end{ex}';
+    var ok=function(){b.textContent='Đã chép ✓';setTimeout(function(){b.textContent='Chép mã LaTeX'},1500)};
+    var tay=function(){var a=tao('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove();ok()};
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,tay);else tay()}
+});
+than.addEventListener('input',function(ev){var c=ev.target.closest('.cau');if(c){boTo(c);saiKhiDoi(c)}});
+than.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.tagName==='INPUT'){var c=ev.target.closest('.cau');if(c&&c.dataset.da!==undefined&&D.ban!=='lam-bai')kiem(c)}});
+function moLG(c,mo){var g=c.querySelector('.lg'),b=c.querySelector('.lgb');if(!g)return;g.hidden=!mo;b.textContent=mo?'Ẩn lời giải':'Xem lời giải';b.setAttribute('aria-expanded',mo)}
+function kiem(c){var bao=c.querySelector('.bao');
+  if(!daLam(c)||(c.dataset.loai==='tf'&&/-/.test(lay(c)))){bao.textContent='Em trả lời đủ rồi bấm Kiểm tra nhé.';return}
+  var ok=dungHet(c);to(c,D.ban==='luyen-tap');
+  bao.textContent=ok?'✓ Chính xác!':D.ban==='luyen-tap'?'✗ Chưa đúng. Đáp án: '+chuDA(c.dataset.loai,c.dataset.da):'✗ Chưa đúng, em thử lại.';
+  if(D.ban==='luyen-tap'){c.dataset.xong=ok?'dung':'sai';moLG(c,true)}
+  saiKhiDoi(c)}
+/* ===== Bài giảng ===== */
+function baiGiang(){
+  var het=nut('Hiện tất cả lời giải',function(){var mo=het.getAttribute('aria-pressed')!=='true';het.setAttribute('aria-pressed',mo);het.textContent=mo?'Ẩn tất cả lời giải':'Hiện tất cả lời giải';CAU.forEach(function(c){moLG(c,mo)})});
+  than.prepend(bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}));
+}
+function bangSo(f){var d=tao('nav','bangso'),truoc='';d.setAttribute('aria-label','Danh sách câu');var p=0;
+  CAU.forEach(function(c){if(c.dataset.loai!==truoc){truoc=c.dataset.loai;p++;d.append(tao('i','',['','I','II','III','IV','V','VI'][p]))}
+    var b=nut(c.querySelector('.so').textContent.replace('Câu ',''),function(){f(c)},d);b.dataset.c=c.dataset.n;b.setAttribute('aria-label','Phần '+p+' câu '+b.textContent)});
+  return d}
+function nutSo(c){return than.querySelector('.bangso [data-c="'+c.dataset.n+'"]')}
+/* ===== Luyện tập ===== */
+function luyenTap(){
+  var st=doc()||{i:0,v:{},x:{}},bs=bangSo(function(c){den(CAU.indexOf(c))}),dem=tao('span');
+  than.prepend(bs);cc.append(dem);
+  nut('Làm lại',function(){try{localStorage.removeItem(KHOA)}catch(e){}location.reload()});
+  document.querySelectorAll('.phan').forEach(function(h){h.hidden=true});
+  var d=tao('div','dieu');nut('← Câu trước',function(){den(i-1)},d,'nutto');nut('Câu sau →',function(){den(i+1)},d,'nutto');than.append(d);
+  CAU.forEach(function(c){dat(c,st.v[c.dataset.n]);if(st.x[c.dataset.n]){c.dataset.xong=st.x[c.dataset.n];to(c,true);moLG(c,true);var n=c.querySelector('input');if(n)n.readOnly=true}});
+  var i=Math.min(st.i||0,CAU.length-1);
+  function cap(){var x=0,y=0;CAU.forEach(function(c){var b=nutSo(c),k=c.dataset.xong;b.classList.toggle('dung',k==='dung');b.classList.toggle('sai',k==='sai');b.classList.toggle('nay',CAU[i]===c);if(k){y++;x+=k==='dung'}});dem.textContent='Đúng '+x+'/'+y+' · đã làm '+y+'/'+CAU.length}
+  function luu(){st={i:i,v:{},x:{}};CAU.forEach(function(c){st.v[c.dataset.n]=lay(c);if(c.dataset.xong)st.x[c.dataset.n]=c.dataset.xong});ghi(st)}
+  function den(k){if(k<0||k>=CAU.length)return;i=k;CAU.forEach(function(c,j){c.hidden=j!==i});d.children[0].disabled=i===0;d.children[1].disabled=i===CAU.length-1;cap();luu()}
+  saiKhiDoi=function(c){if(c.dataset.xong){var n=c.querySelector('input');if(n)n.readOnly=true}cap();luu()};
+  den(i)}
+/* ===== Làm bài ===== */
+function lamBai(){
+  var st=doc()||{},dh=tao('span','dongho'),gio;cc.append(dh);
+  var bs=bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}),kq=tao('div','the'),dau=tao('form','the'),nop;
+  kq.hidden=true;
+  dau.innerHTML='<h2>Thông tin thí sinh</h2><label>Họ và tên<input name="ten" required maxlength="80" autocomplete="name"></label><label>Lớp<input name="lop" required maxlength="20"></label><p></p><button class="nutto">Bắt đầu làm bài</button>';
+  dau.querySelector('p').textContent='Thời gian '+D.phut+' phút, tính từ lúc bấm Bắt đầu. Hết giờ bài tự nộp. Tải lại trang không mất bài.'+(D.gas?' Họ tên, lớp và bài làm được gửi về bảng điểm của giáo viên.':'');
+  than.prepend(dau,kq,bs);
+  nop=nut('Nộp bài',function(){var t=CAU.filter(function(c){return !daLam(c)}).length;
+    if(!nop.dataset.hoi){nop.dataset.hoi=1;nop.textContent=(t?'Còn '+t+' câu trống. ':'')+'Bấm lần nữa để nộp';setTimeout(function(){delete nop.dataset.hoi;nop.textContent='Nộp bài'},5000);return}
+    ketThuc()},than,'nutto');
+  function hien(m){[].forEach.call(than.children,function(x){if(x!==dau&&x!==kq)x.hidden=!m});dau.hidden=m}
+  function tick(){var c=Math.ceil((st.het-Date.now())/1000);if(c<=0){dh.textContent='HẾT GIỜ';ketThuc();return}
+    dh.textContent=('0'+Math.floor(c/60)).slice(-2)+':'+('0'+c%60).slice(-2)}
+  function chay(){hien(true);CAU.forEach(function(c){dat(c,(st.v||{})[c.dataset.n])});CAU.forEach(dau1);gio=setInterval(tick,500);tick()}
+  function dau1(c){nutSo(c).classList.toggle('day',daLam(c))}
+  function gom(){var v={};CAU.forEach(function(c){v[c.dataset.n]=lay(c)});return v}
+  saiKhiDoi=function(c){dau1(c);st.v=gom();ghi(st)};
+  dau.addEventListener('submit',function(ev){ev.preventDefault();st={ten:dau.ten.value.trim(),lop:dau.lop.value.trim(),het:Date.now()+D.phut*6e4,bat:Date.now(),luot:Date.now().toString(36)+Math.random().toString(36).slice(2,9),v:{}};if(!st.ten||!st.lop)return;ghi(st);chay()});
+  function khoaBai(){khoa=true;clearInterval(gio);dh.textContent='ĐÃ NỘP';nop.hidden=true;CAU.forEach(function(c){c.querySelectorAll('input,textarea').forEach(function(x){x.readOnly=true})})}
+  function ketThuc(){if(st.nop)return;st.v=gom();st.nop=Date.now();ghi(st);khoaBai();cham()}
+  function ra(o){st.kq=o;ghi(st);kq.hidden=false;kq.textContent='';
+    kq.append(tao('h2','','Kết quả của '+st.ten+' ('+st.lop+')'));
+    var f=function(x){return (Math.round(x*100)/100).toLocaleString('vi-VN')};
+    kq.append(tao('p','diem',f(o.diem)+' / '+f(o.tong)+' điểm'));
+    if(o.tong>0&&o.tong!==10)kq.append(tao('p','','Quy về thang 10: '+f(o.diem/o.tong*10)));
+    if(D.coTuLuan)kq.append(tao('p','','Chưa gồm phần tự luận, thầy cô chấm riêng.'));
+    CAU.forEach(function(c){var r=(o.cau||{})[c.dataset.n],b=nutSo(c);if(r===undefined)return;b.classList.remove('day');b.classList.add(r==='dung'?'dung':'sai');
+      if(c.dataset.da!==undefined)to(c,true);else if(c.dataset.loai==='mc'){var p=c.querySelector('.p.chon');if(p)p.classList.add(r==='dung'?'dung':'sai')}});
+    kq.scrollIntoView()}
+  function cho(x,lai){kq.hidden=false;kq.textContent='';kq.append(tao('p','',x));if(lai)nut('Gửi lại',cham,kq,'nutto')}
+  var dang=false;
+  function cham(){
+    if(!D.gas){var o={diem:0,tong:0,cau:{}},m={mc:.25,tf:1,sa:.5,tl:0};CAU.forEach(function(c){var l=c.dataset.loai,s=diemCau(l,st.v[c.dataset.n]||'',c.dataset.da);o.diem+=s;o.tong+=m[l];if(l!=='tl')o.cau[c.dataset.n]=s===m[l]?'dung':'sai'});ra(o);return}
+    if(dang)return;dang=true;cho('Đang gửi bài…');
+    /* text/plain để trình duyệt không hỏi trước (preflight), Apps Script không trả lời loại yêu cầu đó */
+    fetch(D.gas,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ma:D.ma,ten:st.ten,lop:st.lop,luot:st.luot,giay:Math.round((st.nop-st.bat)/1000),v:st.v})})
+    .then(function(r){return r.json()}).then(function(o){dang=false;if(o.loi)cho('Máy chủ báo: '+o.loi+'. Em báo thầy cô, bài vẫn được giữ trên máy này.',true);else ra(o)})
+    .catch(function(){dang=false;cho('Chưa gửi được, có thể do mạng. Em giữ nguyên trang này, bài sẽ tự gửi lại khi có mạng.',true)})}
+  window.addEventListener('online',function(){if(st.nop&&!st.kq)cham()});
+  if(st.nop){chay();khoaBai();if(st.kq)ra(st.kq);else cham()}else if(st.het)chay();else hien(false)}
+/* ===== Trình chiếu ===== */
+function trinhChieu(){
+  var i=0,co=1.5,dem=tao('span'),net={},cv=tao('canvas'),but=false,g;cv.id='ve';than.append(cv);
+  var t=nut('◀',function(){den(i-1)});t.setAttribute('aria-label','Câu trước');cc.append(dem);
+  var s=nut('▶',function(){den(i+1)});s.setAttribute('aria-label','Câu sau');
+  nut('A−',function(){cỡ(-.15)});nut('A+',function(){cỡ(.15)});
+  var b=nut('Bút',function(){but=!but;b.setAttribute('aria-pressed',but);cv.classList.toggle('bat',but)});b.setAttribute('aria-pressed',false);
+  nut('Xóa nét',function(){net[i]=[];ve()});
+  var dhb=nut('Bấm giờ',function(){if(g){clearInterval(g);g=null;dhb.textContent='Bấm giờ';return}var h=Date.now()+12e4;g=setInterval(function f(){var c=Math.max(0,Math.ceil((h-Date.now())/1000));dhb.textContent=Math.floor(c/60)+':'+('0'+c%60).slice(-2);if(!c){clearInterval(g);g=null;dhb.textContent='Hết giờ'}},250)});
+  nut('Toàn màn hình',function(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen()});
+  function cỡ(d){co=Math.min(3,Math.max(.8,co+d));document.body.style.setProperty('--co',co);setTimeout(ve,60)}
+  function den(k){if(k<0||k>=CAU.length)return;CAU[i].classList.remove('nay');i=k;CAU[i].classList.add('nay');than.scrollTop=0;dem.textContent=(i+1)+'/'+CAU.length;ve()}
+  function ve(){var w=than.clientWidth,h=Math.max(than.clientHeight,CAU[i].offsetHeight+20),r=window.devicePixelRatio||1;cv.style.width=w+'px';cv.style.height=h+'px';cv.width=w*r;cv.height=h*r;var x=cv.getContext('2d');x.scale(r,r);x.strokeStyle='#C62828';x.lineWidth=3;x.lineCap=x.lineJoin='round';(net[i]||[]).forEach(function(n){x.beginPath();n.forEach(function(p,j){j?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])});x.stroke()})}
+  var dangVe=null;
+  cv.addEventListener('pointerdown',function(e){if(!but)return;cv.setPointerCapture(e.pointerId);dangVe=[[e.offsetX,e.offsetY]];(net[i]=net[i]||[]).push(dangVe)});
+  cv.addEventListener('pointermove',function(e){if(dangVe){dangVe.push([e.offsetX,e.offsetY]);ve()}});
+  ['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){dangVe=null})});
+  document.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowRight'||e.key==='PageDown')den(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')den(i-1)});
+  window.addEventListener('resize',ve);than.addEventListener('click',function(){setTimeout(ve,30)});den(0)}
+({'bai-giang':baiGiang,'luyen-tap':luyenTap,'lam-bai':lamBai,'trinh-chieu':trinhChieu})[D.ban]();
+})();
+
+</script>
+</body>
+</html>

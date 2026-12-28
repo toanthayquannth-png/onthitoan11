@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HK1 TOÁN 11 — HƯNG YÊN 2026-2027 — MÃ ĐỀ 1113 - Bài giảng</title>
+<style>:root{--m:#1F6F5B}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{--n:#1C7378;margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:#1E1A1B;font:17px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+body.luyen-tap{--n:#2C5D96}body.lam-bai{--n:#BA3A2C}body.trinh-chieu{--n:#8D3567}
+.khung{max-width:900px;margin:0 auto;padding:0 14px}
+.dau{position:sticky;top:0;z-index:20;background:var(--n);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.dau .khung{display:flex;align-items:center;gap:10px;min-height:54px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.dau h1{font-size:1.02rem;margin:0;flex:1 1 12em;line-height:1.3}
+.ve{color:#fff;text-decoration:none;font-size:1.4rem;padding:2px 8px}
+#cong-cu{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #E0A100;outline-offset:1px}
+#cong-cu button{background:rgba(255,255,255,.17);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:4px 11px;font-size:.88rem;min-height:34px}
+#cong-cu button[aria-pressed=true]{background:#fff;color:var(--n)}
+.dongho{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem}
+.phan{font-size:1.05rem;margin:26px 0 8px;color:var(--n)}
+.cau{background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);border-radius:14px;padding:12px 16px 14px;margin:12px 0;scroll-margin-top:80px}
+.cau header{display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.so{font-weight:700;color:var(--n)}
+.muc{font-size:.76rem;border-radius:20px;padding:1px 10px;background:#eef;color:#334}
+.mN{background:#E3F4E6;color:#1D5A2A}.mH{background:#E3EEFB;color:#1E4B7E}.mV{background:#FDF0D8;color:#7A4B00}.mC{background:#FBE3E0;color:#8E261B}
+.hinh{display:block;text-align:center;margin:10px 0;overflow-x:auto}
+.hinh svg,.hinh img{max-width:100%;height:auto;display:inline-block;vertical-align:middle}
+.p .hinh{margin:0}
+.kem{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.kem>div:last-child{max-width:min(360px,44vw)}
+.giua{text-align:center}.cuon{display:block;overflow-x:auto;margin:10px 0}
+.bang{border-collapse:collapse;margin:0 auto}.bang td{border:1px solid #9aa;padding:4px 10px;text-align:center}
+.rieng{list-style:none}
+.pa{display:grid;gap:8px;margin-top:10px}.cot4{grid-template-columns:repeat(4,1fr)}.cot2{grid-template-columns:1fr 1fr}
+.p{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;color:inherit;border:1.5px solid #c9d3d6;border-radius:10px;padding:8px 12px;min-height:46px;min-width:0}
+.p>span{min-width:0;overflow-x:auto;overflow-y:hidden;flex:1}
+.p>b{flex:none;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#eef2f3;font-size:.88rem}
+.p.chon,.nut2 .chon{border-color:var(--n);background:color-mix(in srgb,var(--n) 12%,#fff)}.p.chon>b{background:var(--n);color:#fff}
+.dung{border-color:#217A3A!important;background:#E4F5E8!important;color:#124a22!important}.sai{border-color:#B3261E!important;background:#FBE5E3!important;color:#7c1711!important}
+.y{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #e3e8ea;padding:8px 0}.y>span:first-child{min-width:0;overflow-x:auto;overflow-y:hidden}
+.nut2{display:flex;gap:6px;flex:none}.nut2 button{border:1.5px solid #c9d3d6;background:#fff;color:inherit;border-radius:8px;min-width:58px;min-height:40px}
+.ngan{margin-top:10px}.ngan input{width:9em;font-size:1.1rem;padding:6px 10px;border:1.5px solid #9fb0b4;border-radius:8px;text-align:center}
+.tl{width:100%;margin-top:10px;border:1.5px solid #9fb0b4;border-radius:8px;padding:8px}
+.cc{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.cc button,.nutto{border:1.5px solid var(--n);color:var(--n);background:#fff;border-radius:8px;padding:5px 13px;font-size:.92rem;min-height:38px}
+.cc .kt,.nutto{background:var(--n);color:#fff}
+.bao{margin:8px 0 0;font-weight:600}.bao:empty{display:none}
+.lg{margin-top:10px;padding:10px 14px;border-radius:10px;background:#F6F8F2;border:1px solid #d9e0cc;overflow-x:auto}
+.loi-hinh{color:#B3261E}
+mjx-container[display=true]{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.bangso{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.bangso button{min-width:40px;height:38px;border-radius:8px;border:1.5px solid #c9d3d6;background:#fff;color:inherit}.bangso .day{background:color-mix(in srgb,var(--n) 18%,#fff);border-color:var(--n)}.bangso .nay{outline:3px solid var(--n);outline-offset:1px}
+.bangso i{font-style:normal;align-self:center;font-weight:700;color:var(--n);margin:0 2px 0 6px}
+.dieu{display:flex;justify-content:space-between;gap:10px;margin:14px 0}
+.the{background:#fff;border-radius:14px;padding:18px;margin:18px 0;border:1px solid #d5dfe1}.the h2{margin-top:0}.the label{display:block;margin:10px 0;font-weight:600}.the input{display:block;width:100%;padding:9px 12px;border:1.5px solid #9fb0b4;border-radius:8px;font-weight:400;margin-top:4px}
+.diem{font-size:2rem;font-weight:800;color:var(--n);margin:.2em 0}
+footer{text-align:center;color:#566;font-size:.9rem;padding:20px 14px 34px}
+/* trình chiếu */
+body.trinh-chieu{--co:1.5;overflow:hidden;background:#fff}
+.trinh-chieu footer,.trinh-chieu .phan{display:none}
+.trinh-chieu #than{max-width:none;padding:0 3vw;height:calc(100dvh - 60px);overflow:auto;position:relative}
+.trinh-chieu .dau .khung{max-width:none}
+.trinh-chieu .cau{display:none;border:0;border-radius:0;font-size:calc(17px*var(--co));padding:12px 0 70px;max-width:1500px;margin:0 auto}
+.trinh-chieu .cau.nay{display:block}
+.trinh-chieu .cc button,.trinh-chieu .muc{font-size:1rem}
+.trinh-chieu .cc{position:relative;z-index:6}
+.trinh-chieu .p>b{width:1.7em;height:1.7em}
+#ve{position:absolute;left:0;top:0;z-index:5;pointer-events:none;touch-action:none}#ve.bat{pointer-events:auto;cursor:crosshair}
+@media(max-width:640px){body{font-size:16px}.cot4{grid-template-columns:1fr 1fr}.cot2{grid-template-columns:1fr}.kem{grid-template-columns:1fr}.kem>div:last-child{max-width:100%}.y{flex-wrap:wrap}.cau{padding:10px 12px}.trinh-chieu .cau{font-size:calc(12.5px*var(--co))}}
+@media print{.dau,.cc,footer,.bangso,.dieu{display:none}.cau{break-inside:avoid;border:0}}
+</style>
+<script>
+window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],
+macros:{heva:['\\left\\{\\begin{aligned}#1\\end{aligned}\\right.',1],hoac:['\\left[\\begin{aligned}#1\\end{aligned}\\right.',1],vv:['\\overrightarrow{#1}',1],vec:['\\overrightarrow{#1}',1],wideparen:['\\overset{\\frown}{#1}',1],parallelogram:'\\unicode{x25B1}'}},
+chtml:{mtextInheritFont:true},options:{ignoreHtmlClass:'khong-toan',enableMenu:true}};
+</script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
+</head>
+<body class="bai-giang">
+<header class="dau"><div class="khung"><a class="ve" href="../index.html" aria-label="Về danh sách đề">←</a><h1>HK1 TOÁN 11 — HƯNG YÊN 2026-2027 — MÃ ĐỀ 1113</h1><div id="cong-cu"></div></div></header>
+<main class="khung" id="than">
+<h2 class="phan">PHẦN I. Trắc nghiệm nhiều lựa chọn</h2>
+<section class="cau" id="c1" data-n="1" data-loai="mc" data-da="B"><header><span class="so">Câu 1</span></header><div class="de">Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1=-4$ và công sai $d=3$. Số hạng $u_7$ bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$11$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$14$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$-22$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$17$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1=-4$ và công sai $d=3$. Số hạng $u_7$ bằng
+\choice{$11$}{\True $14$}{$-22$}{$17$}
+\loigiai{$u_7=u_1+6d=-4+6\cdot 3=14$. Chọn B.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $u_7=u_1+6d=-4+6\cdot 3=14$. Chọn B.</div></section>
+<section class="cau" id="c2" data-n="2" data-loai="mc" data-da="A"><header><span class="so">Câu 2</span></header><div class="de">Giới hạn $\lim\limits_{n\to+\infty}\dfrac{7}{n}$ bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$0$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$7$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$+\infty$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$1$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Giới hạn $\lim\limits_{n\to+\infty}\dfrac{7}{n}$ bằng
+\choice{\True $0$}{$7$}{$+\infty$}{$1$}
+\loigiai{$\lim\limits_{n\to+\infty}\dfrac{7}{n}=0$. Chọn A.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\lim\limits_{n\to+\infty}\dfrac{7}{n}=0$. Chọn A.</div></section>
+<section class="cau" id="c3" data-n="3" data-loai="mc" data-da="C"><header><span class="so">Câu 3</span></header><div class="de">Giá trị của giới hạn $\lim\limits_{n\to+\infty}\dfrac{8n-3}{2n+1}$ bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$-3$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$8$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$4$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$2$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Giá trị của giới hạn $\lim\limits_{n\to+\infty}\dfrac{8n-3}{2n+1}$ bằng
+\choice{$-3$}{$8$}{\True $4$}{$2$}
+\loigiai{$\lim\limits_{n\to+\infty}\dfrac{8n-3}{2n+1}=\lim\limits_{n\to+\infty}\dfrac{8-\dfrac{3}{n}}{2+\dfrac{1}{n}}=\dfrac{8}{2}=4$. Chọn C.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\lim\limits_{n\to+\infty}\dfrac{8n-3}{2n+1}=\lim\limits_{n\to+\infty}\dfrac{8-\dfrac{3}{n}}{2+\dfrac{1}{n}}=\dfrac{8}{2}=4$. Chọn C.</div></section>
+<section class="cau" id="c4" data-n="4" data-loai="mc" data-da="A"><header><span class="so">Câu 4</span></header><div class="de">Tập giá trị của hàm số $y=\sin x$ là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$[-1;1]$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$(-1;1)$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\mathbb{R}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$[0;1]$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Tập giá trị của hàm số $y=\sin x$ là
+\choice{\True $[-1;1]$}{$(-1;1)$}{$\mathbb{R}$}{$[0;1]$}
+\loigiai{Hàm số $y=\sin x$ có tập giá trị là $[-1;1]$. Chọn A.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Hàm số $y=\sin x$ có tập giá trị là $[-1;1]$. Chọn A.</div></section>
+<section class="cau" id="c5" data-n="5" data-loai="mc" data-da="A"><header><span class="so">Câu 5</span></header><div class="de">Cho dãy số $(u_n)$ với $u_n=4n-3$. Số hạng thứ $5$ của dãy số đã cho là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$17$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$21$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$9$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$13$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho dãy số $(u_n)$ với $u_n=4n-3$. Số hạng thứ $5$ của dãy số đã cho là
+\choice{\True $17$}{$21$}{$9$}{$13$}
+\loigiai{$u_5=4\cdot 5-3=17$. Chọn A.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $u_5=4\cdot 5-3=17$. Chọn A.</div></section>
+<section class="cau" id="c6" data-n="6" data-loai="mc" data-da="A"><header><span class="so">Câu 6</span></header><div class="de">Cho góc $\alpha$ thỏa mãn $\sin\alpha=\dfrac{4}{5}$ và $0&lt;\alpha&lt;\dfrac{\pi}{2}$. Giá trị của $\cos\alpha$ bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\dfrac{3}{5}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\dfrac{4}{3}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\dfrac{3}{4}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$-\dfrac{3}{5}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho góc $\alpha$ thỏa mãn $\sin\alpha=\dfrac{4}{5}$ và $0&lt;\alpha&lt;\dfrac{\pi}{2}$. Giá trị của $\cos\alpha$ bằng
+\choice{\True $\dfrac{3}{5}$}{$\dfrac{4}{3}$}{$\dfrac{3}{4}$}{$-\dfrac{3}{5}$}
+\loigiai{Vì $0&lt;\alpha&lt;\dfrac{\pi}{2}$ nên $\cos\alpha&gt;0$. Do đó $\cos\alpha=\sqrt{1-\sin^2\alpha}=\sqrt{1-\dfrac{16}{25}}=\dfrac{3}{5}$. Chọn A.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Vì $0&lt;\alpha&lt;\dfrac{\pi}{2}$ nên $\cos\alpha&gt;0$. Do đó $\cos\alpha=\sqrt{1-\sin^2\alpha}=\sqrt{1-\dfrac{16}{25}}=\dfrac{3}{5}$. Chọn A.</div></section>
+<section class="cau" id="c7" data-n="7" data-loai="mc" data-da="B"><header><span class="so">Câu 7</span></header><div class="de">Cho dãy số $(u_n)$ biết $u_1=1$ và $u_{n+1}=2u_n+3$ với mọi $n\ge1$. Số hạng $u_3$ bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$11$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$13$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$29$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$5$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho dãy số $(u_n)$ biết $u_1=1$ và $u_{n+1}=2u_n+3$ với mọi $n\ge1$. Số hạng $u_3$ bằng
+\choice{$11$}{\True $13$}{$29$}{$5$}
+\loigiai{$u_2=2u_1+3=5$, $u_3=2u_2+3=13$. Chọn B.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $u_2=2u_1+3=5$, $u_3=2u_2+3=13$. Chọn B.</div></section>
+<section class="cau" id="c8" data-n="8" data-loai="mc" data-da="B"><header><span class="so">Câu 8</span></header><div class="de">Khảo sát thời gian sử dụng điện thoại mỗi ngày (đơn vị: giờ) của một nhóm học sinh thu được bảng tần số ghép nhóm sau:
+<div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Thời gian (giờ)</td><td>$[0;2)$</td><td>$[2;4)$</td><td>$[4;6)$</td></tr><tr><td>Số học sinh</td><td>$6$</td><td>$18$</td><td>$6$</td></tr></table></span>
+</div>
+Giá trị đại diện của nhóm $[2;4)$ là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$4$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$3$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$18$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$2$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Khảo sát thời gian sử dụng điện thoại mỗi ngày (đơn vị: giờ) của một nhóm học sinh thu được bảng tần số ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline Thời gian (giờ) &amp; $[0;2)$ &amp; $[2;4)$ &amp; $[4;6)$ \\
+\hline Số học sinh &amp; $6$ &amp; $18$ &amp; $6$ \\
+\hline
+\end{tabular}
+\end{center}
+Giá trị đại diện của nhóm $[2;4)$ là
+\choice{$4$}{\True $3$}{$18$}{$2$}
+\loigiai{Giá trị đại diện của nhóm $[2;4)$ là $\dfrac{2+4}{2}=3$. Chọn B.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Giá trị đại diện của nhóm $[2;4)$ là $\dfrac{2+4}{2}=3$. Chọn B.</div></section>
+<section class="cau" id="c9" data-n="9" data-loai="mc" data-da="C"><header><span class="so">Câu 9</span></header><div class="de">Cho mẫu số liệu ghép nhóm về độ dài quãng đường đi học (km) của $40$ học sinh như bảng dưới đây:
+<div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Quãng đường (km)</td><td>$[1;3)$</td><td>$[3;5)$</td><td>$[5;7)$</td><td>$[7;9)$</td></tr><tr><td>Số học sinh</td><td>$7$</td><td>$16$</td><td>$11$</td><td>$6$</td></tr></table></span>
+</div>
+Nhóm chứa mốt của mẫu số liệu này là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$[5;7)$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$[1;3)$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$[3;5)$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$[7;9)$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho mẫu số liệu ghép nhóm về độ dài quãng đường đi học (km) của $40$ học sinh như bảng dưới đây:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}
+\hline Quãng đường (km) &amp; $[1;3)$ &amp; $[3;5)$ &amp; $[5;7)$ &amp; $[7;9)$ \\
+\hline Số học sinh &amp; $7$ &amp; $16$ &amp; $11$ &amp; $6$ \\
+\hline
+\end{tabular}
+\end{center}
+Nhóm chứa mốt của mẫu số liệu này là
+\choice{$[5;7)$}{$[1;3)$}{\True $[3;5)$}{$[7;9)$}
+\loigiai{Nhóm $[3;5)$ có tần số lớn nhất, bằng $16$, nên đây là nhóm chứa mốt. Chọn C.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Nhóm $[3;5)$ có tần số lớn nhất, bằng $16$, nên đây là nhóm chứa mốt. Chọn C.</div></section>
+<section class="cau" id="c10" data-n="10" data-loai="mc" data-da="C"><header><span class="so">Câu 10</span></header><div class="de">Đổi số đo của góc $\alpha=135^{\circ}$ sang đơn vị rađian ta được</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\dfrac{2\pi}{3}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\dfrac{5\pi}{6}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\dfrac{3\pi}{4}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\dfrac{3\pi}{2}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Đổi số đo của góc $\alpha=135^{\circ}$ sang đơn vị rađian ta được
+\choice{$\dfrac{2\pi}{3}$}{$\dfrac{5\pi}{6}$}{\True $\dfrac{3\pi}{4}$}{$\dfrac{3\pi}{2}$}
+\loigiai{$135^{\circ}=135\cdot\dfrac{\pi}{180}=\dfrac{3\pi}{4}$. Chọn C.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $135^{\circ}=135\cdot\dfrac{\pi}{180}=\dfrac{3\pi}{4}$. Chọn C.</div></section>
+<section class="cau" id="c11" data-n="11" data-loai="mc" data-da="A"><header><span class="so">Câu 11</span></header><div class="de">Cho cấp số nhân $(u_n)$ có $u_2=10$ và $u_5=80$. Công bội $q$ của cấp số nhân đã cho bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$2$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$-2$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$8$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$4$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho cấp số nhân $(u_n)$ có $u_2=10$ và $u_5=80$. Công bội $q$ của cấp số nhân đã cho bằng
+\choice{\True $2$}{$-2$}{$8$}{$4$}
+\loigiai{Ta có $q^3=\dfrac{u_5}{u_2}=\dfrac{80}{10}=8$ nên $q=2$. Chọn A.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ta có $q^3=\dfrac{u_5}{u_2}=\dfrac{80}{10}=8$ nên $q=2$. Chọn A.</div></section>
+<section class="cau" id="c12" data-n="12" data-loai="mc" data-da="B"><header><span class="so">Câu 12</span></header><div class="de">Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng đi qua $S$ và song song với đường thẳng nào sau đây?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$BD$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$AD$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$AC$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$AB$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng đi qua $S$ và song song với đường thẳng nào sau đây?
+\choice{$BD$}{\True $AD$}{$AC$}{$AB$}
+\loigiai{Vì $AD\parallel BC$, $AD\subset(SAD)$, $BC\subset(SBC)$ và hai mặt phẳng có điểm chung $S$ nên giao tuyến của chúng là đường thẳng đi qua $S$, song song với $AD$ và $BC$. Chọn B.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Vì $AD\parallel BC$, $AD\subset(SAD)$, $BC\subset(SBC)$ và hai mặt phẳng có điểm chung $S$ nên giao tuyến của chúng là đường thẳng đi qua $S$, song song với $AD$ và $BC$. Chọn B.</div></section>
+<h2 class="phan">PHẦN II. Trắc nghiệm đúng/sai</h2>
+<section class="cau" id="c13" data-n="13" data-loai="tf" data-da="SDDD"><header><span class="so">Câu 1</span></header><div class="de">Cho hình chóp $S.ABCD$, đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của các cạnh $SA$ và $BC$.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> $MN\parallel SC$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> $(OMN)\parallel(SCD)$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Giao tuyến của mặt phẳng $(OMN)$ và mặt phẳng $(SAB)$ là đường thẳng đi qua $M$ và song song với $AB$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Giả sử hai tam giác $SAB$ và $ACD$ cân tại $A$. Gọi $AE$, $AF$ là các đường phân giác trong của các tam giác $ABC$ và $SAD$, với $E\in BC$, $F\in SD$. Khi đó đường thẳng $EF$ song song với mặt phẳng $(SAB)$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hình chóp $S.ABCD$, đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của các cạnh $SA$ và $BC$.
+\choiceTF{$MN\parallel SC$}{\True $(OMN)\parallel(SCD)$}{\True Giao tuyến của mặt phẳng $(OMN)$ và mặt phẳng $(SAB)$ là đường thẳng đi qua $M$ và song song với $AB$}{\True Giả sử hai tam giác $SAB$ và $ACD$ cân tại $A$. Gọi $AE$, $AF$ là các đường phân giác trong của các tam giác $ABC$ và $SAD$, với $E\in BC$, $F\in SD$. Khi đó đường thẳng $EF$ song song với mặt phẳng $(SAB)$}
+\loigiai{a) Sai. Nếu $MN\parallel SC$ thì $MN$ và $SC$ đồng phẳng, kéo theo $N\in(SAC)$, vô lí vì $N$ là trung điểm của $BC$.
+
+b) Đúng. $OM$ là đường trung bình của tam giác $SAC$ nên $OM\parallel SC$; $ON$ là đường trung bình của tam giác $BCD$ nên $ON\parallel CD$. Vậy $(OMN)\parallel(SCD)$.
+
+c) Đúng. Vì $(OMN)\parallel(SCD)$ nên giao tuyến của $(OMN)$ với $(SAB)$ song song với giao tuyến của $(SCD)$ với $(SAB)$, tức là đường thẳng qua $S$ song song với $AB$. Giao tuyến cần tìm đi qua điểm chung $M$ và song song với $AB$.
+
+d) Đúng. Đặt $\vec{AB}=\vec b$, $\vec{AD}=\vec d$, $\vec{AS}=\vec s$. Vì hai tam giác $SAB$, $ACD$ cân tại $A$ nên $AB=AS$, $AC=AD$. Theo tính chất đường phân giác, $\dfrac{BE}{EC}=\dfrac{AB}{AC}=\dfrac{AS}{AD}=\dfrac{SF}{FD}=r$. Từ đó $\vec{AE}=\vec b+\dfrac{r}{1+r}\vec d$ và $\vec{AF}=\dfrac{\vec s+r\vec d}{1+r}$, nên $\overrightarrow{EF}=\dfrac{\vec s-(1+r)\vec b}{1+r}$, cùng phương với mặt phẳng $(SAB)$. Vì $E\notin(SAB)$ nên $EF\parallel(SAB)$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> a) Sai. Nếu $MN\parallel SC$ thì $MN$ và $SC$ đồng phẳng, kéo theo $N\in(SAC)$, vô lí vì $N$ là trung điểm của $BC$.<br>b) Đúng. $OM$ là đường trung bình của tam giác $SAC$ nên $OM\parallel SC$; $ON$ là đường trung bình của tam giác $BCD$ nên $ON\parallel CD$. Vậy $(OMN)\parallel(SCD)$.<br>c) Đúng. Vì $(OMN)\parallel(SCD)$ nên giao tuyến của $(OMN)$ với $(SAB)$ song song với giao tuyến của $(SCD)$ với $(SAB)$, tức là đường thẳng qua $S$ song song với $AB$. Giao tuyến cần tìm đi qua điểm chung $M$ và song song với $AB$.<br>d) Đúng. Đặt $\vec{AB}=\vec b$, $\vec{AD}=\vec d$, $\vec{AS}=\vec s$. Vì hai tam giác $SAB$, $ACD$ cân tại $A$ nên $AB=AS$, $AC=AD$. Theo tính chất đường phân giác, $\dfrac{BE}{EC}=\dfrac{AB}{AC}=\dfrac{AS}{AD}=\dfrac{SF}{FD}=r$. Từ đó $\vec{AE}=\vec b+\dfrac{r}{1+r}\vec d$ và $\vec{AF}=\dfrac{\vec s+r\vec d}{1+r}$, nên $\overrightarrow{EF}=\dfrac{\vec s-(1+r)\vec b}{1+r}$, cùng phương với mặt phẳng $(SAB)$. Vì $E\notin(SAB)$ nên $EF\parallel(SAB)$.</div></section>
+<section class="cau" id="c14" data-n="14" data-loai="tf" data-da="DDSD"><header><span class="so">Câu 2</span></header><div class="de">Khi đo mắt cho học sinh khối 10 ở một trường THPT, nhân viên y tế thống kê độ cận thị (đơn vị: đi-ốp) của các học sinh ở bảng sau:
+<div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Độ cận thị</td><td>$[0{,}25;0{,}75)$</td><td>$[0{,}75;1{,}25)$</td><td>$[1{,}25;1{,}75)$</td><td>$[1{,}75;2{,}25)$</td><td>$[2{,}25;2{,}75)$</td></tr><tr><td>Số học sinh</td><td>$25$</td><td>$32$</td><td>$14$</td><td>$12$</td><td>$4$</td></tr></table></span>
+</div></div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Số trung bình của mẫu số liệu trên (làm tròn kết quả đến hàng phần trăm) là $1{,}14$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Nhóm chứa mốt của mẫu số liệu là $[0{,}75;1{,}25)$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Giá trị đại diện của nhóm $[1{,}25;1{,}75)$ là $1$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Trung vị của mẫu số liệu (làm tròn kết quả đến hàng phần nghìn) là $1{,}039$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Khi đo mắt cho học sinh khối 10 ở một trường THPT, nhân viên y tế thống kê độ cận thị (đơn vị: đi-ốp) của các học sinh ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline Độ cận thị &amp; $[0{,}25;0{,}75)$ &amp; $[0{,}75;1{,}25)$ &amp; $[1{,}25;1{,}75)$ &amp; $[1{,}75;2{,}25)$ &amp; $[2{,}25;2{,}75)$ \\
+\hline Số học sinh &amp; $25$ &amp; $32$ &amp; $14$ &amp; $12$ &amp; $4$ \\
+\hline
+\end{tabular}
+\end{center}
+\choiceTF{\True Số trung bình của mẫu số liệu trên (làm tròn kết quả đến hàng phần trăm) là $1{,}14$}{\True Nhóm chứa mốt của mẫu số liệu là $[0{,}75;1{,}25)$}{Giá trị đại diện của nhóm $[1{,}25;1{,}75)$ là $1$}{\True Trung vị của mẫu số liệu (làm tròn kết quả đến hàng phần nghìn) là $1{,}039$}
+\loigiai{Cỡ mẫu là $n=25+32+14+12+4=87$. Các giá trị đại diện lần lượt là $0{,}5$; $1$; $1{,}5$; $2$; $2{,}5$.
+
+a) Đúng. $\bar x=\dfrac{25\cdot0{,}5+32\cdot1+14\cdot1{,}5+12\cdot2+4\cdot2{,}5}{87}=\dfrac{99{,}5}{87}\approx1{,}14$.
+
+b) Đúng. Nhóm $[0{,}75;1{,}25)$ có tần số lớn nhất, bằng $32$.
+
+c) Sai. Giá trị đại diện của nhóm $[1{,}25;1{,}75)$ là $\dfrac{1{,}25+1{,}75}{2}=1{,}5$.
+
+d) Đúng. Vì $\dfrac{n}{2}=43{,}5$ thuộc nhóm $[0{,}75;1{,}25)$ nên $M_e=0{,}75+\dfrac{43{,}5-25}{32}\cdot0{,}5\approx1{,}039$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Cỡ mẫu là $n=25+32+14+12+4=87$. Các giá trị đại diện lần lượt là $0{,}5$; $1$; $1{,}5$; $2$; $2{,}5$.<br>a) Đúng. $\bar x=\dfrac{25\cdot0{,}5+32\cdot1+14\cdot1{,}5+12\cdot2+4\cdot2{,}5}{87}=\dfrac{99{,}5}{87}\approx1{,}14$.<br>b) Đúng. Nhóm $[0{,}75;1{,}25)$ có tần số lớn nhất, bằng $32$.<br>c) Sai. Giá trị đại diện của nhóm $[1{,}25;1{,}75)$ là $\dfrac{1{,}25+1{,}75}{2}=1{,}5$.<br>d) Đúng. Vì $\dfrac{n}{2}=43{,}5$ thuộc nhóm $[0{,}75;1{,}25)$ nên $M_e=0{,}75+\dfrac{43{,}5-25}{32}\cdot0{,}5\approx1{,}039$.</div></section>
+<section class="cau" id="c15" data-n="15" data-loai="tf" data-da="DSSS"><header><span class="so">Câu 3</span></header><div class="de">Sau khi ra trường, anh An xin vào làm cho một công ty với mức lương khởi điểm là $100$ triệu đồng một năm. Cứ sau mỗi năm, công ty trả thêm cho anh $15$ triệu đồng. Gọi $u_n$ (triệu đồng) là số tiền lương mà anh An nhận được ở năm thứ $n$.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Số tiền lương anh An nhận được ở năm thứ $2$ là $115$ triệu đồng</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Số tiền lương anh An nhận được ở năm thứ $10$ là $300$ triệu đồng</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Dãy số $(u_n)$ là cấp số cộng có $u_1=115$ và công sai $d=15$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Giả sử mỗi năm anh An chi tiêu hết $70$ triệu đồng. Vậy sau ít nhất $12$ năm thì anh An mua được căn chung cư $2$ tỷ đồng</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Sau khi ra trường, anh An xin vào làm cho một công ty với mức lương khởi điểm là $100$ triệu đồng một năm. Cứ sau mỗi năm, công ty trả thêm cho anh $15$ triệu đồng. Gọi $u_n$ (triệu đồng) là số tiền lương mà anh An nhận được ở năm thứ $n$.
+\choiceTF{\True Số tiền lương anh An nhận được ở năm thứ $2$ là $115$ triệu đồng}{Số tiền lương anh An nhận được ở năm thứ $10$ là $300$ triệu đồng}{Dãy số $(u_n)$ là cấp số cộng có $u_1=115$ và công sai $d=15$}{Giả sử mỗi năm anh An chi tiêu hết $70$ triệu đồng. Vậy sau ít nhất $12$ năm thì anh An mua được căn chung cư $2$ tỷ đồng}
+\loigiai{Dãy số $(u_n)$ là cấp số cộng có $u_1=100$, $d=15$, nên $u_n=100+15(n-1)$.
+
+a) Đúng. $u_2=115$ triệu đồng.
+
+b) Sai. $u_{10}=100+15\cdot9=235$ triệu đồng.
+
+c) Sai. $u_1=100$, không phải $115$.
+
+d) Sai. Số tiền tiết kiệm sau $n$ năm là $\sum\limits_{k=1}^{n}(u_k-70)=30n+\dfrac{15n(n-1)}{2}$ triệu đồng. Sau $12$ năm anh An tiết kiệm được $1350$ triệu đồng, chưa đủ $2$ tỷ đồng; cần ít nhất $15$ năm.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Dãy số $(u_n)$ là cấp số cộng có $u_1=100$, $d=15$, nên $u_n=100+15(n-1)$.<br>a) Đúng. $u_2=115$ triệu đồng.<br>b) Sai. $u_{10}=100+15\cdot9=235$ triệu đồng.<br>c) Sai. $u_1=100$, không phải $115$.<br>d) Sai. Số tiền tiết kiệm sau $n$ năm là $\sum\limits_{k=1}^{n}(u_k-70)=30n+\dfrac{15n(n-1)}{2}$ triệu đồng. Sau $12$ năm anh An tiết kiệm được $1350$ triệu đồng, chưa đủ $2$ tỷ đồng; cần ít nhất $15$ năm.</div></section>
+<section class="cau" id="c16" data-n="16" data-loai="tf" data-da="SSDD"><header><span class="so">Câu 4</span></header><div class="de">Cho hàm số $f(x)=\cos\left(2x+\dfrac{\pi}{4}\right)$.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Hàm số $f(x)$ có giá trị nhỏ nhất bằng $0$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Tập xác định của hàm số $f(x)$ là $D=[-1;1]$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Phương trình $f(x)=0$ có nghiệm là $x=\dfrac{\pi}{8}+k\dfrac{\pi}{2}$ với $k\in\mathbb{Z}$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Tổng tất cả các nghiệm của phương trình $f(x)=0$ trên đoạn $[0;8]$ bằng $\dfrac{45\pi}{8}$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hàm số $f(x)=\cos\left(2x+\dfrac{\pi}{4}\right)$.
+\choiceTF{Hàm số $f(x)$ có giá trị nhỏ nhất bằng $0$}{Tập xác định của hàm số $f(x)$ là $D=[-1;1]$}{\True Phương trình $f(x)=0$ có nghiệm là $x=\dfrac{\pi}{8}+k\dfrac{\pi}{2}$ với $k\in\mathbb{Z}$}{\True Tổng tất cả các nghiệm của phương trình $f(x)=0$ trên đoạn $[0;8]$ bằng $\dfrac{45\pi}{8}$}
+\loigiai{a) Sai. Giá trị nhỏ nhất của $f(x)$ bằng $-1$.
+
+b) Sai. Tập xác định của $f(x)$ là $\mathbb{R}$.
+
+c) Đúng. $f(x)=0\Leftrightarrow2x+\dfrac{\pi}{4}=\dfrac{\pi}{2}+k\pi\Leftrightarrow x=\dfrac{\pi}{8}+k\dfrac{\pi}{2}$, $k\in\mathbb{Z}$.
+
+d) Đúng. Trên đoạn $[0;8]$, các nghiệm ứng với $k=0,1,2,3,4$. Tổng của chúng bằng $5\cdot\dfrac{\pi}{8}+\dfrac{\pi}{2}(0+1+2+3+4)=\dfrac{45\pi}{8}$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> a) Sai. Giá trị nhỏ nhất của $f(x)$ bằng $-1$.<br>b) Sai. Tập xác định của $f(x)$ là $\mathbb{R}$.<br>c) Đúng. $f(x)=0\Leftrightarrow2x+\dfrac{\pi}{4}=\dfrac{\pi}{2}+k\pi\Leftrightarrow x=\dfrac{\pi}{8}+k\dfrac{\pi}{2}$, $k\in\mathbb{Z}$.<br>d) Đúng. Trên đoạn $[0;8]$, các nghiệm ứng với $k=0,1,2,3,4$. Tổng của chúng bằng $5\cdot\dfrac{\pi}{8}+\dfrac{\pi}{2}(0+1+2+3+4)=\dfrac{45\pi}{8}$.</div></section>
+<h2 class="phan">PHẦN III. Trả lời ngắn</h2>
+<section class="cau" id="c17" data-n="17" data-loai="sa" data-da="10"><header><span class="so">Câu 1</span></header><div class="de">Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với $AB\parallel CD$ và $AB=3CD$. Gọi $M$ là điểm trên cạnh $SA$ sao cho $SA=3SM$, $N$ là trung điểm của cạnh $SB$. Mặt phẳng $(\alpha)$ đi qua hai điểm $M$, $N$ và song song với đường thẳng $BC$. Biết mặt phẳng $(\alpha)$ cắt cạnh $SD$ tại điểm $Q$ và $\dfrac{SQ}{SD}=\dfrac{a}{b}$ ($a,b\in\mathbb{N}^{*}$; $\dfrac{a}{b}$ là phân số tối giản). Tính $a+b$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 1"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với $AB\parallel CD$ và $AB=3CD$. Gọi $M$ là điểm trên cạnh $SA$ sao cho $SA=3SM$, $N$ là trung điểm của cạnh $SB$. Mặt phẳng $(\alpha)$ đi qua hai điểm $M$, $N$ và song song với đường thẳng $BC$. Biết mặt phẳng $(\alpha)$ cắt cạnh $SD$ tại điểm $Q$ và $\dfrac{SQ}{SD}=\dfrac{a}{b}$ ($a,b\in\mathbb{N}^{*}$; $\dfrac{a}{b}$ là phân số tối giản). Tính $a+b$.
+\shortans{$10$}
+\loigiai{Đặt hệ tọa độ afin với $A(0;0;0)$, $B(3;0;0)$, $D(d;1;0)$, $C(d+1;1;0)$, $S(0;0;1)$. Khi đó $M\left(0;0;\dfrac{2}{3}\right)$, $N\left(\dfrac{3}{2};0;\dfrac{1}{2}\right)$ và $\overrightarrow{BC}=(d-2;1;0)$. Điểm $Q$ trên $SD$ có dạng $Q(td;t;1-t)$ với $t=\dfrac{SQ}{SD}$. Vì $Q\in(\alpha)$ nên viết $\overrightarrow{MQ}=u\overrightarrow{MN}+v\overrightarrow{BC}$; so sánh các tọa độ được $v=t$, $u=\dfrac{4t}{3}$ và $\dfrac{2}{3}-\dfrac{2t}{9}=1-t$, suy ra $t=\dfrac{3}{7}$. Vậy $\dfrac{a}{b}=\dfrac{3}{7}$ và $a+b=10$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Đặt hệ tọa độ afin với $A(0;0;0)$, $B(3;0;0)$, $D(d;1;0)$, $C(d+1;1;0)$, $S(0;0;1)$. Khi đó $M\left(0;0;\dfrac{2}{3}\right)$, $N\left(\dfrac{3}{2};0;\dfrac{1}{2}\right)$ và $\overrightarrow{BC}=(d-2;1;0)$. Điểm $Q$ trên $SD$ có dạng $Q(td;t;1-t)$ với $t=\dfrac{SQ}{SD}$. Vì $Q\in(\alpha)$ nên viết $\overrightarrow{MQ}=u\overrightarrow{MN}+v\overrightarrow{BC}$; so sánh các tọa độ được $v=t$, $u=\dfrac{4t}{3}$ và $\dfrac{2}{3}-\dfrac{2t}{9}=1-t$, suy ra $t=\dfrac{3}{7}$. Vậy $\dfrac{a}{b}=\dfrac{3}{7}$ và $a+b=10$.</div></section>
+<section class="cau" id="c18" data-n="18" data-loai="sa" data-da="-4,8"><header><span class="so">Câu 2</span></header><div class="de">Cho hai góc lượng giác $a$, $b$ đồng thời thỏa mãn các điều kiện: $\tan a+\tan b=1$, $\cos(a-b)=\dfrac{2}{5}$ và $\cos(a+b)&gt;0$. Tính giá trị của biểu thức $P=\tan2a+\tan2b$ (kết quả viết dưới dạng số thập phân).</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 2"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hai góc lượng giác $a$, $b$ đồng thời thỏa mãn các điều kiện: $\tan a+\tan b=1$, $\cos(a-b)=\dfrac{2}{5}$ và $\cos(a+b)&gt;0$. Tính giá trị của biểu thức $P=\tan2a+\tan2b$ (kết quả viết dưới dạng số thập phân).
+\shortans{$-4{,}8$}
+\loigiai{Đặt $p=\tan a\tan b$. Ta có $(1+\tan^2a)(1+\tan^2b)=1+(\tan a+\tan b)^2-2p+p^2=(p-1)^2+1$, nên $\dfrac{|1+p|}{\sqrt{(p-1)^2+1}}=\cos(a-b)=\dfrac{2}{5}$. Mặt khác $\cos(a-b)$ và $\cos(a+b)$ cùng dấu với $\cos a\cos b(1+p)$ và $\cos a\cos b(1-p)$; cả hai đều dương nên $|p|&lt;1$. Bình phương đẳng thức trên được $21p^2+58p+17=0$, tức $p=-\dfrac{1}{3}$ hoặc $p=-\dfrac{17}{7}$; chỉ $p=-\dfrac{1}{3}$ thỏa mãn $|p|&lt;1$. Khi đó $P=\dfrac{2(\tan a+\tan b)(1-p)}{1-(\tan^2a+\tan^2b)+p^2}=\dfrac{2(1-p)}{2p+p^2}=\dfrac{8/3}{-5/9}=-\dfrac{24}{5}=-4{,}8$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Đặt $p=\tan a\tan b$. Ta có $(1+\tan^2a)(1+\tan^2b)=1+(\tan a+\tan b)^2-2p+p^2=(p-1)^2+1$, nên $\dfrac{|1+p|}{\sqrt{(p-1)^2+1}}=\cos(a-b)=\dfrac{2}{5}$. Mặt khác $\cos(a-b)$ và $\cos(a+b)$ cùng dấu với $\cos a\cos b(1+p)$ và $\cos a\cos b(1-p)$; cả hai đều dương nên $|p|&lt;1$. Bình phương đẳng thức trên được $21p^2+58p+17=0$, tức $p=-\dfrac{1}{3}$ hoặc $p=-\dfrac{17}{7}$; chỉ $p=-\dfrac{1}{3}$ thỏa mãn $|p|&lt;1$. Khi đó $P=\dfrac{2(\tan a+\tan b)(1-p)}{1-(\tan^2a+\tan^2b)+p^2}=\dfrac{2(1-p)}{2p+p^2}=\dfrac{8/3}{-5/9}=-\dfrac{24}{5}=-4{,}8$.</div></section>
+<section class="cau" id="c19" data-n="19" data-loai="sa" data-da="3,75"><header><span class="so">Câu 3</span></header><div class="de">Trong một buổi kiểm tra độ nảy của bóng pickleball, người ta thả rơi tự do một quả bóng pickleball theo phương thẳng đứng từ độ cao $h$ (mét) so với mặt sân phẳng. Mỗi lần chạm sân, quả bóng nảy lên theo phương thẳng đứng đạt độ cao bằng $q$ lần độ cao ngay trước đó ($0&lt;q&lt;1$). Biết rằng tổng độ cao đạt được của quả bóng ở lần nảy thứ nhất và lần nảy thứ hai bằng $\dfrac{5}{3}$ lần tổng độ cao đạt được ở lần nảy thứ hai và lần nảy thứ ba, đồng thời tổng quãng đường quả bóng di chuyển được kể từ lúc thả cho đến khi chạm sân lần thứ tư bằng $12{,}57$ m. Tính độ cao ban đầu $h$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 3"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Trong một buổi kiểm tra độ nảy của bóng pickleball, người ta thả rơi tự do một quả bóng pickleball theo phương thẳng đứng từ độ cao $h$ (mét) so với mặt sân phẳng. Mỗi lần chạm sân, quả bóng nảy lên theo phương thẳng đứng đạt độ cao bằng $q$ lần độ cao ngay trước đó ($0&lt;q&lt;1$). Biết rằng tổng độ cao đạt được của quả bóng ở lần nảy thứ nhất và lần nảy thứ hai bằng $\dfrac{5}{3}$ lần tổng độ cao đạt được ở lần nảy thứ hai và lần nảy thứ ba, đồng thời tổng quãng đường quả bóng di chuyển được kể từ lúc thả cho đến khi chạm sân lần thứ tư bằng $12{,}57$ m. Tính độ cao ban đầu $h$.
+\shortans{$3{,}75$}
+\loigiai{Độ cao ở ba lần nảy đầu tiên lần lượt là $hq$, $hq^2$, $hq^3$. Từ $hq+hq^2=\dfrac{5}{3}(hq^2+hq^3)$ suy ra $1=\dfrac{5}{3}q$, tức $q=\dfrac{3}{5}=0{,}6$. Quãng đường đi được đến khi chạm sân lần thứ tư là $h+2hq+2hq^2+2hq^3=h\left[1+2(0{,}6+0{,}36+0{,}216)\right]=3{,}352h$. Do đó $3{,}352h=12{,}57$, suy ra $h=3{,}75$ m.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Độ cao ở ba lần nảy đầu tiên lần lượt là $hq$, $hq^2$, $hq^3$. Từ $hq+hq^2=\dfrac{5}{3}(hq^2+hq^3)$ suy ra $1=\dfrac{5}{3}q$, tức $q=\dfrac{3}{5}=0{,}6$. Quãng đường đi được đến khi chạm sân lần thứ tư là $h+2hq+2hq^2+2hq^3=h\left[1+2(0{,}6+0{,}36+0{,}216)\right]=3{,}352h$. Do đó $3{,}352h=12{,}57$, suy ra $h=3{,}75$ m.</div></section>
+<section class="cau" id="c20" data-n="20" data-loai="sa" data-da="14"><header><span class="so">Câu 4</span></header><div class="de">Cho số thực $a$ thỏa mãn $\lim\limits_{n\to+\infty}\dfrac{an+5}{2n+1}=3$. Tính giá trị của biểu thức $P=3a-4$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 4"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho số thực $a$ thỏa mãn $\lim\limits_{n\to+\infty}\dfrac{an+5}{2n+1}=3$. Tính giá trị của biểu thức $P=3a-4$.
+\shortans{$14$}
+\loigiai{$\lim\limits_{n\to+\infty}\dfrac{an+5}{2n+1}=\dfrac{a}{2}=3$ nên $a=6$. Vậy $P=3\cdot6-4=14$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\lim\limits_{n\to+\infty}\dfrac{an+5}{2n+1}=\dfrac{a}{2}=3$ nên $a=6$. Vậy $P=3\cdot6-4=14$.</div></section>
+<section class="cau" id="c21" data-n="21" data-loai="sa" data-da="2"><header><span class="so">Câu 5</span></header><div class="de">Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành với $SA=12a$ ($a&gt;0$). Gọi $M$ là trung điểm của cạnh $SA$ và $P$ là điểm trên cạnh $SD$ sao cho $SP=\dfrac{1}{3}SD$. Đường thẳng qua $P$ song song với $AD$ cắt cạnh $SA$ tại $Q$. Biết độ dài đoạn thẳng $MQ$ bằng $ka$. Tìm giá trị của $k$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 5"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành với $SA=12a$ ($a&gt;0$). Gọi $M$ là trung điểm của cạnh $SA$ và $P$ là điểm trên cạnh $SD$ sao cho $SP=\dfrac{1}{3}SD$. Đường thẳng qua $P$ song song với $AD$ cắt cạnh $SA$ tại $Q$. Biết độ dài đoạn thẳng $MQ$ bằng $ka$. Tìm giá trị của $k$.
+\shortans{$2$}
+\loigiai{Trong tam giác $SAD$, đường thẳng qua $P$ song song với $AD$ cắt $SA$ tại $Q$ nên theo định lí Thalès $\dfrac{SQ}{SA}=\dfrac{SP}{SD}=\dfrac{1}{3}$, suy ra $SQ=\dfrac{1}{3}\cdot12a=4a$. Vì $M$ là trung điểm của $SA$ nên $SM=6a$. Do đó $MQ=SM-SQ=2a$, vậy $k=2$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Trong tam giác $SAD$, đường thẳng qua $P$ song song với $AD$ cắt $SA$ tại $Q$ nên theo định lí Thalès $\dfrac{SQ}{SA}=\dfrac{SP}{SD}=\dfrac{1}{3}$, suy ra $SQ=\dfrac{1}{3}\cdot12a=4a$. Vì $M$ là trung điểm của $SA$ nên $SM=6a$. Do đó $MQ=SM-SQ=2a$, vậy $k=2$.</div></section>
+<section class="cau" id="c22" data-n="22" data-loai="sa" data-da="3"><header><span class="so">Câu 6</span></header><div class="de">Độ cao $h$ (m) của một cabin trên vòng đu quay so với mặt đất theo thời gian $t$ (phút) kể từ lúc bắt đầu quay được mô hình hóa bởi công thức $h(t)=25-20\cos\left(\dfrac{\pi}{10}t\right)$ (m). Trong khoảng thời gian từ $0$ phút đến $30$ phút kể từ lúc bắt đầu quay, có bao nhiêu thời điểm cabin đạt độ cao $35$ m?</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 6"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Độ cao $h$ (m) của một cabin trên vòng đu quay so với mặt đất theo thời gian $t$ (phút) kể từ lúc bắt đầu quay được mô hình hóa bởi công thức $h(t)=25-20\cos\left(\dfrac{\pi}{10}t\right)$ (m). Trong khoảng thời gian từ $0$ phút đến $30$ phút kể từ lúc bắt đầu quay, có bao nhiêu thời điểm cabin đạt độ cao $35$ m?
+\shortans{$3$}
+\loigiai{$h(t)=35\Leftrightarrow\cos\left(\dfrac{\pi}{10}t\right)=-\dfrac{1}{2}\Leftrightarrow\dfrac{\pi}{10}t=\dfrac{2\pi}{3}+2k\pi$ hoặc $\dfrac{\pi}{10}t=\dfrac{4\pi}{3}+2k\pi$, $k\in\mathbb{Z}$. Suy ra $t=\dfrac{20}{3}+20k$ hoặc $t=\dfrac{40}{3}+20k$. Trong khoảng từ $0$ đến $30$ phút có ba thời điểm: $t=\dfrac{20}{3}$, $t=\dfrac{40}{3}$ và $t=\dfrac{80}{3}$ phút.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $h(t)=35\Leftrightarrow\cos\left(\dfrac{\pi}{10}t\right)=-\dfrac{1}{2}\Leftrightarrow\dfrac{\pi}{10}t=\dfrac{2\pi}{3}+2k\pi$ hoặc $\dfrac{\pi}{10}t=\dfrac{4\pi}{3}+2k\pi$, $k\in\mathbb{Z}$. Suy ra $t=\dfrac{20}{3}+20k$ hoặc $t=\dfrac{40}{3}+20k$. Trong khoảng từ $0$ đến $30$ phút có ba thời điểm: $t=\dfrac{20}{3}$, $t=\dfrac{40}{3}$ và $t=\dfrac{80}{3}$ phút.</div></section>
+</main>
+<footer>Nguồn đề Hưng Yên: Sở Giáo dục và Đào tạo Hưng Yên, qua toanmath.com</footer>
+<script id="du-lieu" type="application/json">{"ban": "bai-giang", "ma": "hk1-toan11-hung-yen-1113", "ten": "HK1 TOÁN 11 — HƯNG YÊN 2026-2027 — MÃ ĐỀ 1113", "phut": 90, "gas": "", "tong": 10.0, "coTuLuan": false}</script>
+<script>
+(function(){
+'use strict';
+var D=JSON.parse(document.getElementById('du-lieu').textContent),than=document.getElementById('than'),cc=document.getElementById('cong-cu');
+var CAU=[].slice.call(document.querySelectorAll('.cau'));
+var KHOA='de-toan:'+location.pathname+':'+D.ma+':'+D.ban;
+function doc(){try{return JSON.parse(localStorage.getItem(KHOA)||'null')}catch(e){return null}}
+function ghi(o){try{localStorage.setItem(KHOA,JSON.stringify(o))}catch(e){}}
+function tao(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function nut(x,f,cha,c){var b=tao('button',c,x);b.type='button';b.addEventListener('click',f);(cha||cc).append(b);return b}
+function so(v){return String(v).replace(/\s/g,'').replace('−','-').replace(',','.')}
+function bang(a,b){a=so(a);b=so(b);if(a==='')return false;return a===b||(!isNaN(a)&&!isNaN(b)&&Math.abs(a-b)<1e-9)}
+/* đọc / đặt câu trả lời của một câu */
+function lay(c){var l=c.dataset.loai,x;
+  if(l==='mc'){x=c.querySelector('.p.chon');return x?x.dataset.k:''}
+  if(l==='tf')return [].map.call(c.querySelectorAll('.y'),function(y){var b=y.querySelector('.chon');return b?b.dataset.k:'-'}).join('');
+  x=c.querySelector('input,textarea');return x?x.value.trim():''}
+function dat(c,v){var l=c.dataset.loai;if(!v)return;
+  if(l==='mc'){var p=c.querySelector('.p[data-k="'+v+'"]');if(p)p.classList.add('chon')}
+  else if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){var b=y.querySelector('[data-k="'+v[i]+'"]');if(b)b.classList.add('chon')});
+  else c.querySelector('input,textarea').value=v}
+function daLam(c){var v=lay(c);return c.dataset.loai==='tf'?/[DS]/.test(v):v!==''}
+function diemCau(l,v,k){
+  if(l==='mc')return v===k?.25:0;
+  if(l==='sa')return bang(v,k)?.5:0;
+  if(l==='tf'){var n=0;for(var i=0;i<4;i++)n+=v[i]===k[i];return [0,.1,.25,.5,1][n]}
+  return 0}
+function chuDA(l,k){return l==='tf'?k.split('').map(function(x,i){return 'abcd'[i]+') '+(x==='D'?'Đúng':'Sai')}).join(' · '):k}
+/* tô đúng/sai; lo = lộ cả đáp án đúng */
+function to(c,lo){var l=c.dataset.loai,k=c.dataset.da,v=lay(c);
+  if(l==='mc')c.querySelectorAll('.p').forEach(function(p){p.classList.toggle('dung',p.dataset.k===k&&(lo||v===k));p.classList.toggle('sai',p.dataset.k===v&&v!==k)});
+  if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){y.querySelectorAll('button').forEach(function(b){var ch=b.classList.contains('chon');b.classList.toggle('dung',b.dataset.k===k[i]&&(lo||ch));b.classList.toggle('sai',ch&&b.dataset.k!==k[i])})});
+  if(l==='sa'){var i=c.querySelector('input');i.classList.toggle('dung',bang(v,k));i.classList.toggle('sai',v!==''&&!bang(v,k))}}
+function boTo(c){c.querySelectorAll('.dung,.sai').forEach(function(x){x.classList.remove('dung','sai')});var b=c.querySelector('.bao');if(b)b.textContent=''}
+function dungHet(c){var l=c.dataset.loai;return l==='tf'?lay(c)===c.dataset.da:l==='sa'?bang(lay(c),c.dataset.da):lay(c)===c.dataset.da}
+var khoa=false,saiKhiDoi=function(){};
+than.addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;var c=b.closest('.cau');if(!c)return;
+  if(b.classList.contains('p')){
+    if(khoa||c.dataset.xong)return;
+    c.querySelectorAll('.p').forEach(function(x){x.classList.toggle('chon',x===b)});
+    if(D.ban!=='lam-bai')kiem(c);saiKhiDoi(c);
+  }else if(b.parentNode.classList.contains('nut2')){
+    if(khoa||c.dataset.xong)return;
+    boTo(c);b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('chon',x===b)});saiKhiDoi(c);
+  }else if(b.classList.contains('kt'))kiem(c);
+  else if(b.classList.contains('hd')){to(c,true);c.querySelector('.bao').textContent='Đáp án: '+chuDA(c.dataset.loai,c.dataset.da)}
+  else if(b.classList.contains('lgb'))moLG(c,c.querySelector('.lg').hidden);
+  else if(b.classList.contains('tex')){var t='\\begin{ex}'+b.dataset.tex+'\n\\end{ex}';
+    var ok=function(){b.textContent='Đã chép ✓';setTimeout(function(){b.textContent='Chép mã LaTeX'},1500)};
+    var tay=function(){var a=tao('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove();ok()};
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,tay);else tay()}
+});
+than.addEventListener('input',function(ev){var c=ev.target.closest('.cau');if(c){boTo(c);saiKhiDoi(c)}});
+than.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.tagName==='INPUT'){var c=ev.target.closest('.cau');if(c&&c.dataset.da!==undefined&&D.ban!=='lam-bai')kiem(c)}});
+function moLG(c,mo){var g=c.querySelector('.lg'),b=c.querySelector('.lgb');if(!g)return;g.hidden=!mo;b.textContent=mo?'Ẩn lời giải':'Xem lời giải';b.setAttribute('aria-expanded',mo)}
+function kiem(c){var bao=c.querySelector('.bao');
+  if(!daLam(c)||(c.dataset.loai==='tf'&&/-/.test(lay(c)))){bao.textContent='Em trả lời đủ rồi bấm Kiểm tra nhé.';return}
+  var ok=dungHet(c);to(c,D.ban==='luyen-tap');
+  bao.textContent=ok?'✓ Chính xác!':D.ban==='luyen-tap'?'✗ Chưa đúng. Đáp án: '+chuDA(c.dataset.loai,c.dataset.da):'✗ Chưa đúng, em thử lại.';
+  if(D.ban==='luyen-tap'){c.dataset.xong=ok?'dung':'sai';moLG(c,true)}
+  saiKhiDoi(c)}
+/* ===== Bài giảng ===== */
+function baiGiang(){
+  var het=nut('Hiện tất cả lời giải',function(){var mo=het.getAttribute('aria-pressed')!=='true';het.setAttribute('aria-pressed',mo);het.textContent=mo?'Ẩn tất cả lời giải':'Hiện tất cả lời giải';CAU.forEach(function(c){moLG(c,mo)})});
+  than.prepend(bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}));
+}
+function bangSo(f){var d=tao('nav','bangso'),truoc='';d.setAttribute('aria-label','Danh sách câu');var p=0;
+  CAU.forEach(function(c){if(c.dataset.loai!==truoc){truoc=c.dataset.loai;p++;d.append(tao('i','',['','I','II','III','IV','V','VI'][p]))}
+    var b=nut(c.querySelector('.so').textContent.replace('Câu ',''),function(){f(c)},d);b.dataset.c=c.dataset.n;b.setAttribute('aria-label','Phần '+p+' câu '+b.textContent)});
+  return d}
+function nutSo(c){return than.querySelector('.bangso [data-c="'+c.dataset.n+'"]')}
+/* ===== Luyện tập ===== */
+function luyenTap(){
+  var st=doc()||{i:0,v:{},x:{}},bs=bangSo(function(c){den(CAU.indexOf(c))}),dem=tao('span');
+  than.prepend(bs);cc.append(dem);
+  nut('Làm lại',function(){try{localStorage.removeItem(KHOA)}catch(e){}location.reload()});
+  document.querySelectorAll('.phan').forEach(function(h){h.hidden=true});
+  var d=tao('div','dieu');nut('← Câu trước',function(){den(i-1)},d,'nutto');nut('Câu sau →',function(){den(i+1)},d,'nutto');than.append(d);
+  CAU.forEach(function(c){dat(c,st.v[c.dataset.n]);if(st.x[c.dataset.n]){c.dataset.xong=st.x[c.dataset.n];to(c,true);moLG(c,true);var n=c.querySelector('input');if(n)n.readOnly=true}});
+  var i=Math.min(st.i||0,CAU.length-1);
+  function cap(){var x=0,y=0;CAU.forEach(function(c){var b=nutSo(c),k=c.dataset.xong;b.classList.toggle('dung',k==='dung');b.classList.toggle('sai',k==='sai');b.classList.toggle('nay',CAU[i]===c);if(k){y++;x+=k==='dung'}});dem.textContent='Đúng '+x+'/'+y+' · đã làm '+y+'/'+CAU.length}
+  function luu(){st={i:i,v:{},x:{}};CAU.forEach(function(c){st.v[c.dataset.n]=lay(c);if(c.dataset.xong)st.x[c.dataset.n]=c.dataset.xong});ghi(st)}
+  function den(k){if(k<0||k>=CAU.length)return;i=k;CAU.forEach(function(c,j){c.hidden=j!==i});d.children[0].disabled=i===0;d.children[1].disabled=i===CAU.length-1;cap();luu()}
+  saiKhiDoi=function(c){if(c.dataset.xong){var n=c.querySelector('input');if(n)n.readOnly=true}cap();luu()};
+  den(i)}
+/* ===== Làm bài ===== */
+function lamBai(){
+  var st=doc()||{},dh=tao('span','dongho'),gio;cc.append(dh);
+  var bs=bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}),kq=tao('div','the'),dau=tao('form','the'),nop;
+  kq.hidden=true;
+  dau.innerHTML='<h2>Thông tin thí sinh</h2><label>Họ và tên<input name="ten" required maxlength="80" autocomplete="name"></label><label>Lớp<input name="lop" required maxlength="20"></label><p></p><button class="nutto">Bắt đầu làm bài</button>';
+  dau.querySelector('p').textContent='Thời gian '+D.phut+' phút, tính từ lúc bấm Bắt đầu. Hết giờ bài tự nộp. Tải lại trang không mất bài.'+(D.gas?' Họ tên, lớp và bài làm được gửi về bảng điểm của giáo viên.':'');
+  than.prepend(dau,kq,bs);
+  nop=nut('Nộp bài',function(){var t=CAU.filter(function(c){return !daLam(c)}).length;
+    if(!nop.dataset.hoi){nop.dataset.hoi=1;nop.textContent=(t?'Còn '+t+' câu trống. ':'')+'Bấm lần nữa để nộp';setTimeout(function(){delete nop.dataset.hoi;nop.textContent='Nộp bài'},5000);return}
+    ketThuc()},than,'nutto');
+  function hien(m){[].forEach.call(than.children,function(x){if(x!==dau&&x!==kq)x.hidden=!m});dau.hidden=m}
+  function tick(){var c=Math.ceil((st.het-Date.now())/1000);if(c<=0){dh.textContent='HẾT GIỜ';ketThuc();return}
+    dh.textContent=('0'+Math.floor(c/60)).slice(-2)+':'+('0'+c%60).slice(-2)}
+  function chay(){hien(true);CAU.forEach(function(c){dat(c,(st.v||{})[c.dataset.n])});CAU.forEach(dau1);gio=setInterval(tick,500);tick()}
+  function dau1(c){nutSo(c).classList.toggle('day',daLam(c))}
+  function gom(){var v={};CAU.forEach(function(c){v[c.dataset.n]=lay(c)});return v}
+  saiKhiDoi=function(c){dau1(c);st.v=gom();ghi(st)};
+  dau.addEventListener('submit',function(ev){ev.preventDefault();st={ten:dau.ten.value.trim(),lop:dau.lop.value.trim(),het:Date.now()+D.phut*6e4,bat:Date.now(),luot:Date.now().toString(36)+Math.random().toString(36).slice(2,9),v:{}};if(!st.ten||!st.lop)return;ghi(st);chay()});
+  function khoaBai(){khoa=true;clearInterval(gio);dh.textContent='ĐÃ NỘP';nop.hidden=true;CAU.forEach(function(c){c.querySelectorAll('input,textarea').forEach(function(x){x.readOnly=true})})}
+  function ketThuc(){if(st.nop)return;st.v=gom();st.nop=Date.now();ghi(st);khoaBai();cham()}
+  function ra(o){st.kq=o;ghi(st);kq.hidden=false;kq.textContent='';
+    kq.append(tao('h2','','Kết quả của '+st.ten+' ('+st.lop+')'));
+    var f=function(x){return (Math.round(x*100)/100).toLocaleString('vi-VN')};
+    kq.append(tao('p','diem',f(o.diem)+' / '+f(o.tong)+' điểm'));
+    if(o.tong>0&&o.tong!==10)kq.append(tao('p','','Quy về thang 10: '+f(o.diem/o.tong*10)));
+    if(D.coTuLuan)kq.append(tao('p','','Chưa gồm phần tự luận, thầy cô chấm riêng.'));
+    CAU.forEach(function(c){var r=(o.cau||{})[c.dataset.n],b=nutSo(c);if(r===undefined)return;b.classList.remove('day');b.classList.add(r==='dung'?'dung':'sai');
+      if(c.dataset.da!==undefined)to(c,true);else if(c.dataset.loai==='mc'){var p=c.querySelector('.p.chon');if(p)p.classList.add(r==='dung'?'dung':'sai')}});
+    kq.scrollIntoView()}
+  function cho(x,lai){kq.hidden=false;kq.textContent='';kq.append(tao('p','',x));if(lai)nut('Gửi lại',cham,kq,'nutto')}
+  var dang=false;
+  function cham(){
+    if(!D.gas){var o={diem:0,tong:0,cau:{}},m={mc:.25,tf:1,sa:.5,tl:0};CAU.forEach(function(c){var l=c.dataset.loai,s=diemCau(l,st.v[c.dataset.n]||'',c.dataset.da);o.diem+=s;o.tong+=m[l];if(l!=='tl')o.cau[c.dataset.n]=s===m[l]?'dung':'sai'});ra(o);return}
+    if(dang)return;dang=true;cho('Đang gửi bài…');
+    /* text/plain để trình duyệt không hỏi trước (preflight), Apps Script không trả lời loại yêu cầu đó */
+    fetch(D.gas,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ma:D.ma,ten:st.ten,lop:st.lop,luot:st.luot,giay:Math.round((st.nop-st.bat)/1000),v:st.v})})
+    .then(function(r){return r.json()}).then(function(o){dang=false;if(o.loi)cho('Máy chủ báo: '+o.loi+'. Em báo thầy cô, bài vẫn được giữ trên máy này.',true);else ra(o)})
+    .catch(function(){dang=false;cho('Chưa gửi được, có thể do mạng. Em giữ nguyên trang này, bài sẽ tự gửi lại khi có mạng.',true)})}
+  window.addEventListener('online',function(){if(st.nop&&!st.kq)cham()});
+  if(st.nop){chay();khoaBai();if(st.kq)ra(st.kq);else cham()}else if(st.het)chay();else hien(false)}
+/* ===== Trình chiếu ===== */
+function trinhChieu(){
+  var i=0,co=1.5,dem=tao('span'),net={},cv=tao('canvas'),but=false,g;cv.id='ve';than.append(cv);
+  var t=nut('◀',function(){den(i-1)});t.setAttribute('aria-label','Câu trước');cc.append(dem);
+  var s=nut('▶',function(){den(i+1)});s.setAttribute('aria-label','Câu sau');
+  nut('A−',function(){cỡ(-.15)});nut('A+',function(){cỡ(.15)});
+  var b=nut('Bút',function(){but=!but;b.setAttribute('aria-pressed',but);cv.classList.toggle('bat',but)});b.setAttribute('aria-pressed',false);
+  nut('Xóa nét',function(){net[i]=[];ve()});
+  var dhb=nut('Bấm giờ',function(){if(g){clearInterval(g);g=null;dhb.textContent='Bấm giờ';return}var h=Date.now()+12e4;g=setInterval(function f(){var c=Math.max(0,Math.ceil((h-Date.now())/1000));dhb.textContent=Math.floor(c/60)+':'+('0'+c%60).slice(-2);if(!c){clearInterval(g);g=null;dhb.textContent='Hết giờ'}},250)});
+  nut('Toàn màn hình',function(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen()});
+  function cỡ(d){co=Math.min(3,Math.max(.8,co+d));document.body.style.setProperty('--co',co);setTimeout(ve,60)}
+  function den(k){if(k<0||k>=CAU.length)return;CAU[i].classList.remove('nay');i=k;CAU[i].classList.add('nay');than.scrollTop=0;dem.textContent=(i+1)+'/'+CAU.length;ve()}
+  function ve(){var w=than.clientWidth,h=Math.max(than.clientHeight,CAU[i].offsetHeight+20),r=window.devicePixelRatio||1;cv.style.width=w+'px';cv.style.height=h+'px';cv.width=w*r;cv.height=h*r;var x=cv.getContext('2d');x.scale(r,r);x.strokeStyle='#C62828';x.lineWidth=3;x.lineCap=x.lineJoin='round';(net[i]||[]).forEach(function(n){x.beginPath();n.forEach(function(p,j){j?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])});x.stroke()})}
+  var dangVe=null;
+  cv.addEventListener('pointerdown',function(e){if(!but)return;cv.setPointerCapture(e.pointerId);dangVe=[[e.offsetX,e.offsetY]];(net[i]=net[i]||[]).push(dangVe)});
+  cv.addEventListener('pointermove',function(e){if(dangVe){dangVe.push([e.offsetX,e.offsetY]);ve()}});
+  ['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){dangVe=null})});
+  document.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowRight'||e.key==='PageDown')den(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')den(i-1)});
+  window.addEventListener('resize',ve);than.addEventListener('click',function(){setTimeout(ve,30)});den(0)}
+({'bai-giang':baiGiang,'luyen-tap':luyenTap,'lam-bai':lamBai,'trinh-chieu':trinhChieu})[D.ban]();
+})();
+
+</script>
+</body>
+</html>
